@@ -1,5 +1,6 @@
 import { Outlet } from "react-router-dom";
 import NavbarGlidePill from "@/components/navbars/NavbarGlidePill";
+import ContactModal from "@/components/sections/contact/ContactModal";
 import { ArrowUpRight, Globe } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -171,6 +172,8 @@ export default function Layout() {
           </div>
         </div>
       </footer>
+
+      <ContactModal />
     </div>
   );
 }
