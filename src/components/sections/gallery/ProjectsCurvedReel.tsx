@@ -49,6 +49,7 @@ const SCREEN_FRAGMENT = `
   uniform vec2 uSize;
   uniform float uArrow;
   uniform float uAnimateScroll;
+  uniform float uTexAspect;
   uniform float uTime;
   varying vec2 vUv;
   float roundedBox(vec2 p, vec2 b, float r) {
@@ -61,15 +62,15 @@ const SCREEN_FRAGMENT = `
     return length(pa - ba * clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0));
   }
   float getScrollProgress(float t) {
-    float cycle = mod(t, 8.0);
-    if (cycle < 0.8) return 0.0;
-    if (cycle < 3.8) {
-      float p = (cycle - 0.8) / 3.0;
+    float cycle = mod(t, 10.0);
+    if (cycle < 1.0) return 0.0;
+    if (cycle < 5.5) {
+      float p = (cycle - 1.0) / 4.5;
       return p * p * (3.0 - 2.0 * p);
     }
-    if (cycle < 4.8) return 1.0;
-    if (cycle < 7.8) {
-      float p = (cycle - 4.8) / 3.0;
+    if (cycle < 6.5) return 1.0;
+    if (cycle < 9.5) {
+      float p = (cycle - 6.5) / 3.0;
       return 1.0 - (p * p * (3.0 - 2.0 * p));
     }
     return 0.0;
@@ -81,11 +82,11 @@ const SCREEN_FRAGMENT = `
     vec2 uv = vUv;
     if (uAnimateScroll > 0.5) {
       float progress = getScrollProgress(uTime * 0.85);
-      float zoom = 1.45;
-      float ySpan = 1.0 / zoom;
-      float yMaxOffset = 1.0 - ySpan;
-      float curOffset = progress * yMaxOffset;
-      uv.y = (vUv.y * ySpan) + (yMaxOffset - curOffset);
+      float planeAspect = uSize.x / uSize.y;
+      float texAspect = uTexAspect > 0.01 ? uTexAspect : 0.44;
+      float ySpan = min(1.0, texAspect / planeAspect);
+      float startY = (1.0 - ySpan) * (1.0 - progress);
+      uv.y = startY + vUv.y * ySpan;
     }
     vec4 color = texture2D(uMap, uv);
     if (uArrow > 0.001) {
@@ -158,6 +159,7 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
     const screens = items.map((item) => {
       let video: HTMLVideoElement | null = null;
       let map: THREE.Texture;
+      const initTexAspect = 0.44;
       if (item.videoSrc && !reduce) {
         video = document.createElement("video");
         video.src = item.videoSrc;
@@ -169,7 +171,11 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
         video.crossOrigin = "anonymous";
         map = new THREE.VideoTexture(video);
       } else {
-        map = loader.load(item.imageSrc);
+        map = loader.load(item.imageSrc, (tex) => {
+          if (tex.image && tex.image.height > 0) {
+            material.uniforms.uTexAspect.value = tex.image.width / tex.image.height;
+          }
+        });
       }
       map.colorSpace = THREE.SRGBColorSpace;
       map.anisotropy = renderer.capabilities.getMaxAnisotropy();
@@ -185,6 +191,7 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
           uSize: { value: new THREE.Vector2(PLANE_W, PLANE_H) },
           uArrow: { value: 0 },
           uAnimateScroll: { value: item.animateScroll ? 1.0 : 0.0 },
+          uTexAspect: { value: initTexAspect },
           ...press,
         },
         transparent: true,
