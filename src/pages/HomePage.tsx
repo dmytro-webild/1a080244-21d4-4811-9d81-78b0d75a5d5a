@@ -159,14 +159,6 @@ export default function HomePage() {
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
               href: "https://breathelandscaping.com"
-            },
-            {
-              name: "Solenne",
-              category: "Boutique Hotel · +310% Direct Bookings",
-              year: "2025",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
-              href: "#contact"
             }
           ]}
         />
