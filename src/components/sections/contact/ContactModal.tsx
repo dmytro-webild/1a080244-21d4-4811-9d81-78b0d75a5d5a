@@ -148,7 +148,7 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 id="modal-mobile"
                 name="mobile"
                 required
-                placeholder="e.g. +44 7700 900077"
+                placeholder="e.g. +61 412 345 678"
                 className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
               />
             </div>
