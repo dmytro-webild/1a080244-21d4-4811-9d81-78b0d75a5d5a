@@ -16,7 +16,7 @@ export default function HomePage() {
       {/* 01 HERO SECTION */}
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Evlo"
+          brand="Evlo Digital"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -35,7 +35,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Evlo",
+            title: "Evlo Digital",
             description: "The catalyst for professional growth. We evolve your online presence into a high-converting growth engine that captures targeted leads and scales revenue."
           }}
           chapters={[
@@ -222,7 +222,7 @@ export default function HomePage() {
               <Sparkles className="w-3.5 h-3.5" /> Growth Catalyst Engine
             </div>
             <h2 className="text-3xl md:text-5xl font-heading font-normal tracking-tight">
-              The Evlo Growth Ecosystem.
+              The Evlo Digital Growth Ecosystem.
             </h2>
             <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
               Every tool, framework, and strategy in our stack is engineered for one goal: evolving your business, capturing targeted leads, and expanding your revenue.
@@ -260,7 +260,7 @@ export default function HomePage() {
         <FeaturesStatCards
           tag="Proven Impact"
           title="Empirical growth for ambitious brands"
-          description="Evlo acts as a catalyst for professional growth. Here is what happens when business leaders evolve their digital presence with us."
+          description="Evlo Digital acts as a catalyst for professional growth. Here is what happens when business leaders evolve their digital presence with us."
           textAnimation="slide-up"
           features={[
             {
@@ -296,7 +296,7 @@ export default function HomePage() {
             <div className="max-w-2xl space-y-4">
               <span className="text-xs font-mono uppercase tracking-widest text-accent">Methodology</span>
               <h2 className="text-3xl md:text-5xl font-heading font-normal tracking-tight">
-                How Evlo fuels your digital evolution.
+                How Evlo Digital fuels your digital evolution.
               </h2>
             </div>
             <p className="text-sm text-muted-foreground max-w-md leading-relaxed">
@@ -391,7 +391,7 @@ export default function HomePage() {
               price: "$7,200",
               period: "/ month",
               features: [
-                "Dedicated Evlo growth team",
+                "Dedicated Evlo Digital growth team",
                 "Monthly CRO & lead funnels optimization",
                 "Competitor tracking & market adaptation",
                 "Priority Slack channel & growth reviews",
@@ -407,11 +407,11 @@ export default function HomePage() {
       <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
         <TestimonialDragCarousel
           label="Success Stories"
-          title="Founders on their Evlo evolution"
-          description="Hear how business leaders used Evlo to evolve their online presence, generate targeted leads, and achieve unprecedented revenue growth."
+          title="Founders on their Evlo Digital evolution"
+          description="Hear how business leaders used Evlo Digital to evolve their online presence, generate targeted leads, and achieve unprecedented revenue growth."
           items={[
             {
-              quote: "Evlo completely evolved our online presence. We went from blending in with our rivals to generating 280% more qualified leads in the first 90 days. They are a true catalyst for professional growth.",
+              quote: "Evlo Digital completely evolved our online presence. We went from blending in with our rivals to generating 280% more qualified leads in the first 90 days. They are a true catalyst for professional growth.",
               name: "Julien Moreau",
               role: "Founder & CEO, Vauclair",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
@@ -421,7 +421,7 @@ export default function HomePage() {
               }
             },
             {
-              quote: "Our previous website was holding us back against larger competitors. Evlo gave us a commanding digital presence that immediately drove a 310% increase in direct, high-margin revenue.",
+              quote: "Our previous website was holding us back against larger competitors. Evlo Digital gave us a commanding digital presence that immediately drove a 310% increase in direct, high-margin revenue.",
               name: "Elena Rossi",
               role: "Owner, Villa Solenne",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-woman-with-curly-hair-1600.webp",
@@ -431,7 +431,7 @@ export default function HomePage() {
               }
             },
             {
-              quote: "Evlo acted as an invaluable growth partner. The lead architecture they built resulted in a 45% surge in enterprise trials within weeks of launch.",
+              quote: "Evlo Digital acted as an invaluable growth partner. The lead architecture they built resulted in a 45% surge in enterprise trials within weeks of launch.",
               name: "Sophie Lang",
               role: "COO, Keel",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/businesswoman-happy-be-back-work-1600.webp",
@@ -441,7 +441,7 @@ export default function HomePage() {
               }
             },
             {
-              quote: "Before working with Evlo, prospects frequently compared us to low-cost alternatives. Evlo redefined our positioning—we stand out clearly, and revenue has grown by 190%.",
+              quote: "Before working with Evlo Digital, prospects frequently compared us to low-cost alternatives. Evlo Digital redefined our positioning—we stand out clearly, and revenue has grown by 190%.",
               name: "Marcus Hale",
               role: "Managing Director, Showroom 911",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/side-view-smiley-man-working-desk-1600.webp",
@@ -451,7 +451,7 @@ export default function HomePage() {
               }
             },
             {
-              quote: "Evlo transformed our business online. The targeted lead pipeline they created doubled our customer inquiries in six weeks, leaving our competitors scrambling to keep up.",
+              quote: "Evlo Digital transformed our business online. The targeted lead pipeline they created doubled our customer inquiries in six weeks, leaving our competitors scrambling to keep up.",
               name: "Ava Brennan",
               role: "Co-founder, Stack Shack",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/front-view-business-woman-suit-1600.webp",
@@ -476,7 +476,7 @@ export default function HomePage() {
         <ContactSpotlightRoom
           label="Get In Touch"
           title="Start your digital evolution"
-          description="Let's discuss how Evlo can elevate your online presence, generate targeted leads, and drive revenue growth. We reply within 24 hours."
+          description="Let's discuss how Evlo Digital can elevate your online presence, generate targeted leads, and drive revenue growth. We reply within 24 hours."
           email="hello@evlo.co"
           cta={{
             text: "Evolve Your Brand",
