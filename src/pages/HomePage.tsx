@@ -16,7 +16,7 @@ export default function HomePage() {
       {/* 01 HERO SECTION */}
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Undertow Studio"
+          brand="Evlo"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -35,37 +35,37 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Undertow",
-            description: "A web design studio crafting bespoke, kinetic websites people fall into."
+            title: "Evlo",
+            description: "The catalyst for professional growth. We evolve your online presence into a high-converting growth engine that captures targeted leads and scales revenue."
           }}
           chapters={[
             {
               index: "01",
-              title: "Every screen is a site we shipped.",
-              description: "Watches, cars, coffee, safaris, luxury hotels. Every single one is live.",
+              title: "Evolution isn't subtle. Your brand shouldn't be either.",
+              description: "We rebuild your digital presence to dominate your market, engage decision makers, and convert traffic into qualified leads.",
               from: 0.14,
               to: 0.32,
               align: "left"
             },
             {
               index: "02",
-              title: "Scroll faster. The walls keep up.",
-              description: "Dive in and the 3D screens spin with you. Reverse and they revolve back.",
+              title: "Targeted lead generation built into every pixel.",
+              description: "Bespoke digital experiences engineered to attract high-value clients, accelerate revenue, and outshine your competitors.",
               from: 0.36,
               to: 0.54,
               align: "right"
             },
             {
               index: "03",
-              title: "At the bottom, there's room for one more.",
-              description: "Yours.",
+              title: "Ready to accelerate your revenue growth?",
+              description: "Your digital evolution starts here.",
               from: 0.58,
               to: 0.72,
               align: "left"
             }
           ]}
           length={7}
-          scrollHint="Scroll to dive"
+          scrollHint="Scroll to explore"
           interactionHint="Hover to scatter · Drag to spin"
         />
       </div>
@@ -75,14 +75,14 @@ export default function HomePage() {
         <WavyMarquee
           speed={70}
           items={[
-            { text: "✦ 14x Awwwards Site of the Day" },
-            { text: "✦ 60FPS Kinetic WebGL & Motion" },
-            { text: "✦ FWA of the Month Winner" },
-            { text: "✦ CSSDesignAwards Studio Gold" },
-            { text: "✦ Custom Interactive Interfaces" },
-            { text: "✦ High-Converting E-Commerce" },
-            { text: "✦ Editorial Art Direction" },
-            { text: "✦ Shopify Plus & Next.js Experts" },
+            { text: "✦ Evolving Digital Presence" },
+            { text: "✦ Targeted Lead Generation" },
+            { text: "✦ Accelerated Revenue Growth" },
+            { text: "✦ Catalyst for Professional Growth" },
+            { text: "✦ Differentiate From Competitors" },
+            { text: "✦ High-Converting Web Architecture" },
+            { text: "✦ Strategic Market Positioning" },
+            { text: "✦ Data-Driven Growth Telemetry" },
           ]}
         />
       </div>
@@ -91,58 +91,58 @@ export default function HomePage() {
       <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
         <ServicesParticleBento
           label="Capabilities"
-          title="What we build"
-          description="One studio for everything your site needs: from visual identity and 3D interactions to high-conversion engineering."
+          title="How we evolve your business"
+          description="Full-spectrum digital evolution designed to elevate your brand authority, capture targeted leads, and maximize revenue growth."
           items={[
             {
-              title: "Web design",
-              description: "Sites that look like nobody else's. Art direction, bespoke spatial layouts, and fluid motion, designed screen by screen.",
+              title: "Digital Presence Evolution",
+              description: "Transform outdated sites into high-impact digital destinations that command respect and position you as an undisputed market leader.",
               tags: [
-                "Art direction",
-                "UI design",
-                "Motion"
+                "Visual Strategy",
+                "Brand Elevation",
+                "Market Authority"
               ],
               icon: "browser"
             },
             {
-              title: "Development",
-              description: "Fast, accessible builds on modern stacks. Custom shaders and WebGL animations that hold sixty frames per second.",
+              title: "Targeted Lead Generation",
+              description: "Friction-free lead funnels, high-intent landing pages, and smart capture flows engineered to turn qualified prospects into clients.",
               tags: [
-                "Next.js",
-                "WebGL",
-                "Headless CMS"
+                "Lead Funnels",
+                "CRO Systems",
+                "Pipeline Growth"
+              ],
+              icon: "growth"
+            },
+            {
+              title: "Revenue Acceleration",
+              description: "Transform traffic into measurable enterprise value. Optimized checkout paths, higher order values, and revenue telemetry.",
+              tags: [
+                "Revenue Strategy",
+                "Conversion Flow",
+                "ROI Tracking"
               ],
               icon: "code"
             },
             {
-              title: "Brand identity",
-              description: "Names, logos, bespoke type systems and color palettes that carry seamlessly from screen to print.",
+              title: "Competitive Differentiators",
+              description: "Stand out sharply in crowded markets. We uncover your unique edge so competitors simply cannot compete for your target clients.",
               tags: [
-                "Logo",
-                "Visual system",
-                "Guidelines"
+                "Positioning",
+                "Brand Distinction",
+                "Competitive Edge"
               ],
               icon: "nib"
             },
             {
-              title: "E-commerce",
-              description: "Stores built to sell. Expressive product pages and tailored checkouts that transform casual browsers into buyers.",
+              title: "Growth Catalyst & SEO",
+              description: "Search engine dominance, ultra-fast performance, and steady telemetry optimization cycles that drive sustainable revenue growth.",
               tags: [
-                "Shopify",
-                "Checkout",
-                "Conversion"
+                "SEO Dominance",
+                "Performance Ops",
+                "Scale Systems"
               ],
               icon: "bag"
-            },
-            {
-              title: "SEO & Growth",
-              description: "Search optimization, analytics telemetry and steady experiment cycles so your site keeps earning after launch.",
-              tags: [
-                "SEO",
-                "Analytics",
-                "A/B testing"
-              ],
-              icon: "growth"
             }
           ]}
         />
@@ -151,12 +151,12 @@ export default function HomePage() {
       {/* 04 SELECTED WORK CURVED REEL */}
       <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
         <ProjectsCurvedReel
-          label="Selected work"
-          linkText="View case study"
+          label="Selected Client Evolutions"
+          linkText="View Case Study"
           items={[
             {
               name: "Vauclair",
-              category: "Watchmaker",
+              category: "Luxury Horology · +280% Lead Pipeline",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
@@ -164,7 +164,7 @@ export default function HomePage() {
             },
             {
               name: "Showroom 911",
-              category: "Car dealer",
+              category: "Automotive Retail · +190% Revenue Surge",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
@@ -172,7 +172,7 @@ export default function HomePage() {
             },
             {
               name: "Weeby",
-              category: "Prebiotic soda",
+              category: "DTC Beverage · Competitive Differentiation",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
@@ -180,7 +180,7 @@ export default function HomePage() {
             },
             {
               name: "Funkel",
-              category: "Craft soda",
+              category: "Craft Beverage · Brand Presence Evolution",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
@@ -188,7 +188,7 @@ export default function HomePage() {
             },
             {
               name: "Solenne",
-              category: "Seaside hotel",
+              category: "Boutique Hotel · +310% Direct Bookings",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
@@ -196,7 +196,7 @@ export default function HomePage() {
             },
             {
               name: "Keel",
-              category: "SaaS platform",
+              category: "Enterprise SaaS · +45% Lead Conversion",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
@@ -204,7 +204,7 @@ export default function HomePage() {
             },
             {
               name: "Stack Shack",
-              category: "Burger joint",
+              category: "Hospitality Group · Local Market Dominance",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
@@ -219,35 +219,35 @@ export default function HomePage() {
         <div className="mx-auto w-[var(--container)] space-y-12">
           <div className="max-w-2xl space-y-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-accent/20 bg-accent/10 px-3.5 py-1 text-xs font-mono text-accent">
-              <Sparkles className="w-3.5 h-3.5" /> Interactive Playground
+              <Sparkles className="w-3.5 h-3.5" /> Growth Catalyst Engine
             </div>
             <h2 className="text-3xl md:text-5xl font-heading font-normal tracking-tight">
-              Throw our tech stack around.
+              The Evlo Growth Ecosystem.
             </h2>
             <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-              Every tool and technique we use is built for physical, tactile feedback. Drag, fling, and toss any pill below to test the physics engine in action.
+              Every tool, framework, and strategy in our stack is engineered for one goal: evolving your business, capturing targeted leads, and expanding your revenue.
             </p>
           </div>
 
           <div className="h-[360px] md:h-[480px] w-full rounded-2xl border border-border/70 bg-background/60 p-4 relative shadow-2xl">
             <ThrowableTagPile
               tags={[
-                "WebGL Shaders",
+                "Targeted Lead Gen",
+                "Revenue Acceleration",
+                "Digital Evolution",
+                "Competitive Advantage",
+                "High-Intent Funnels",
+                "Brand Authority",
+                "CRO Systems",
+                "Professional Growth",
+                "SEO Dominance",
+                "Bespoke Engineering",
                 "60FPS Motion",
-                "Next.js 15",
-                "Tailwind CSS",
-                "Three.js 3D",
-                "GSAP Physics",
+                "Interactive UX",
+                "Analytics Telemetry",
+                "Market Distinction",
                 "TypeScript Strict",
-                "Shopify Hydrogen",
-                "Sanity CMS",
-                "A11y Standards",
-                "Kinetic Type",
-                "Interactive Reel",
-                "Editorial UX",
-                "Micro-Interactions",
-                "Dark Mode Luxury",
-                "Conversion Engine"
+                "Growth Catalyst"
               ]}
               className="h-full"
             />
@@ -259,33 +259,33 @@ export default function HomePage() {
       <div id="impact" data-webild-section="FeaturesStatCards" data-webild-section-id="FeaturesStatCards-1" data-section="features">
         <FeaturesStatCards
           tag="Proven Impact"
-          title="Real outcomes for real brands"
-          description="Craft is meaningless if it doesn't move business metrics. Here is what happens when founders partner with Undertow."
+          title="Empirical growth for ambitious brands"
+          description="Evlo acts as a catalyst for professional growth. Here is what happens when business leaders evolve their digital presence with us."
           textAnimation="slide-up"
           features={[
             {
               icon: TrendingUp,
-              title: "Average increase in direct revenue and inquiries within 90 days of site launch.",
-              stat: { value: 300, suffix: "%" }
+              title: "Average increase in targeted lead inquiries within 90 days of launch.",
+              stat: { value: 340, suffix: "%" }
             },
             {
               icon: Zap,
-              title: "Maintained frame rate across complex WebGL interactions and 3D screen reels.",
-              stat: { value: 60, suffix: "fps" }
+              title: "Average revenue growth driven by optimized web presence & funnels.",
+              stat: { value: 195, suffix: "%" }
             },
             {
               icon: Sparkles,
-              title: "Lift in mobile & desktop signup conversions reported by client product teams.",
-              stat: { value: 34, suffix: "%" }
+              title: "Clients confirming clear competitive separation in their industry.",
+              stat: { value: 98, suffix: "%" }
             },
             {
               icon: Award,
-              title: "International design accolades won by sites designed & developed in-house.",
-              stat: { value: 14, suffix: "x" }
+              title: "Average return on investment delivered through strategic positioning.",
+              stat: { value: 4.8, suffix: "x" }
             }
           ]}
-          primaryButton={{ text: "View all projects", href: "#work" }}
-          secondaryButton={{ text: "Start a project", href: "#contact" }}
+          primaryButton={{ text: "Explore Client Evolutions", href: "#work" }}
+          secondaryButton={{ text: "Evolve Your Brand", href: "#contact" }}
         />
       </div>
 
@@ -296,11 +296,11 @@ export default function HomePage() {
             <div className="max-w-2xl space-y-4">
               <span className="text-xs font-mono uppercase tracking-widest text-accent">Methodology</span>
               <h2 className="text-3xl md:text-5xl font-heading font-normal tracking-tight">
-                How we turn ideas into immersive web experiences.
+                How Evlo fuels your digital evolution.
               </h2>
             </div>
             <p className="text-sm text-muted-foreground max-w-md leading-relaxed">
-              No endless committees or generic templates. A focused 4-step studio pipeline designed to ship fast without sacrificing craft.
+              A structured 4-stage catalyst framework designed to elevate your online presence, attract target buyers, and scale revenue.
             </p>
           </div>
 
@@ -309,26 +309,26 @@ export default function HomePage() {
               {
                 step: "01",
                 icon: Compass,
-                title: "Discovery & Concept",
-                description: "We dive deep into your brand identity, business goals, and audience psychology to craft a distinctive visual narrative."
+                title: "Competitive Audit & Strategy",
+                description: "We analyze your target market, buyer personas, and key competitors to pinpoint distinct positioning angles and growth opportunities."
               },
               {
                 step: "02",
                 icon: Layers,
-                title: "Kinetic Wireframes",
-                description: "Before locking design static frames, we prototype motion, typography scale, and 3D layouts directly in code."
+                title: "Digital Presence Evolution",
+                description: "We craft a premium visual identity and bespoke digital interface that commands authority and differentiates you from market rivals."
               },
               {
                 step: "03",
                 icon: Cpu,
-                title: "Full-Stack Build",
-                description: "Bespoke engineering with Next.js, WebGL, dynamic CMS fields, strict TypeScript, and flawless mobile responsiveness."
+                title: "Targeted Lead Architecture",
+                description: "We engineer high-converting lead funnels, frictionless conversion flows, and automated CRM telemetry to capture qualified prospects."
               },
               {
                 step: "04",
                 icon: Rocket,
-                title: "Launch & Growth",
-                description: "Performance optimization, domain handoff, telemetry setup, and continuous post-launch optimization."
+                title: "Revenue Scale & Launch",
+                description: "We optimize performance, deploy search authority strategies, and continuously refine conversion paths for ongoing revenue growth."
               }
             ].map((item, idx) => (
               <AppearOnScroll key={item.step} delay={idx * 0.1}>
@@ -353,51 +353,51 @@ export default function HomePage() {
       {/* 08 PRICING FLIP TICKETS */}
       <div id="pricing" data-webild-section="PricingFlipTickets" data-webild-section-id="PricingFlipTickets-1" data-section="pricing" className="py-24 md:py-36 bg-card/20 border-t border-border/50">
         <PricingFlipTickets
-          label="Transparent Engagement"
+          label="Strategic Investment"
           priceLabel="Starting at"
           items={[
             {
-              title: "Design Sprint",
-              description: "A rapid 2-week transformation for high-priority landing pages or brand pivots.",
-              price: "$4,500",
+              title: "Evolution Sprint",
+              description: "A rapid 2-week transformation designed to re-align your flagship touchpoint and convert traffic into leads.",
+              price: "$4,800",
               period: "flat rate",
               features: [
-                "1 flagship page design & build",
-                "Custom kinetic typography",
-                "Mobile & desktop responsiveness",
-                "2 iterations rounds",
-                "10-day turnaround"
+                "1 flagship page evolution",
+                "Targeted lead capture funnel",
+                "Competitor separation audit",
+                "Full mobile & desktop optimization",
+                "10-day rapid delivery"
               ],
-              cta: { text: "Book a Sprint", href: "#contact" }
+              cta: { text: "Book an Evolution Sprint", href: "#contact" }
             },
             {
-              title: "Complete Build",
-              description: "Full end-to-end website design, 3D/WebGL animations, and CMS integration.",
-              price: "$12,000",
+              title: "Complete Growth Engine",
+              description: "End-to-end digital presence evolution, bespoke brand positioning, lead architecture, and revenue optimization.",
+              price: "$14,500",
               period: "flat rate",
               featured: true,
               features: [
-                "Up to 8 custom page layouts",
-                "Bespoke 3D / WebGL motion",
-                "Headless CMS setup",
-                "Full SEO & Analytics telemetry",
-                "60-day post-launch warranty"
+                "Full digital presence evolution (up to 8 pages)",
+                "Targeted lead generation system",
+                "Competitive positioning framework",
+                "Revenue & CRO analytics telemetry",
+                "90-day growth warranty & support"
               ],
-              cta: { text: "Start Complete Build", href: "#contact" }
+              cta: { text: "Start Complete Evolution", href: "#contact" }
             },
             {
-              title: "Studio Retainer",
-              description: "Continuous design & engineering partnership for scaling digital brands.",
-              price: "$6,500",
+              title: "Growth Retainer",
+              description: "Continuous design, lead generation optimization, and growth engineering for scaling businesses.",
+              price: "$7,200",
               period: "/ month",
               features: [
-                "Dedicated studio hours",
-                "Monthly feature drops",
-                "A/B testing & CRO experiments",
-                "Priority Slack channel",
-                "Cancel anytime"
+                "Dedicated Evlo growth team",
+                "Monthly CRO & lead funnels optimization",
+                "Competitor tracking & market adaptation",
+                "Priority Slack channel & growth reviews",
+                "Flexible month-to-month agreement"
               ],
-              cta: { text: "Join Retainer", href: "#contact" }
+              cta: { text: "Join Growth Retainer", href: "#contact" }
             }
           ]}
         />
@@ -406,42 +406,42 @@ export default function HomePage() {
       {/* 09 TESTIMONIALS DRAG CAROUSEL */}
       <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
         <TestimonialDragCarousel
-          label="Kind words"
-          title="Clients, in their words"
-          description="Founders and team leaders on what changed once their Undertow site went live."
+          label="Success Stories"
+          title="Founders on their Evlo evolution"
+          description="Hear how business leaders used Evlo to evolve their online presence, generate targeted leads, and achieve unprecedented revenue growth."
           items={[
             {
-              quote: "Undertow understood that a luxury watch is sold on microscopic detail. The website carries that exact precision, and inquiries from new international markets have nearly tripled.",
+              quote: "Evlo completely evolved our online presence. We went from blending in with our rivals to generating 280% more qualified leads in the first 90 days. They are a true catalyst for professional growth.",
               name: "Julien Moreau",
               role: "Founder & CEO, Vauclair",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
               link: {
-                text: "Read case study",
+                text: "View Case Study",
                 href: "#work"
               }
             },
             {
-              quote: "Our website finally feels like physically arriving at the coastal villa. Direct reservations outpace third-party agencies for the first time in our hotel's history.",
+              quote: "Our previous website was holding us back against larger competitors. Evlo gave us a commanding digital presence that immediately drove a 310% increase in direct, high-margin revenue.",
               name: "Elena Rossi",
               role: "Owner, Villa Solenne",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-woman-with-curly-hair-1600.webp",
               link: {
-                text: "Read case study",
+                text: "View Case Study",
                 href: "#work"
               }
             },
             {
-              quote: "They shipped a complex SaaS marketing site on schedule, with a level of visual craft our engineering team still marvels at. Trial signups rose 34% in month one.",
+              quote: "Evlo acted as an invaluable growth partner. The lead architecture they built resulted in a 45% surge in enterprise trials within weeks of launch.",
               name: "Sophie Lang",
               role: "COO, Keel",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/businesswoman-happy-be-back-work-1600.webp",
               link: {
-                text: "Read case study",
+                text: "View Case Study",
                 href: "#work"
               }
             },
             {
-              quote: "Buyers used to browse on their phone and drive to a local dealership. Now they reserve viewings straight from the supercar page. Showroom visits jumped 41%.",
+              quote: "Before working with Evlo, prospects frequently compared us to low-cost alternatives. Evlo redefined our positioning—we stand out clearly, and revenue has grown by 190%.",
               name: "Marcus Hale",
               role: "Managing Director, Showroom 911",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/side-view-smiley-man-working-desk-1600.webp",
@@ -451,7 +451,7 @@ export default function HomePage() {
               }
             },
             {
-              quote: "We came asking for a basic food menu site and left with a legendary brand identity. Delivery orders doubled in six weeks.",
+              quote: "Evlo transformed our business online. The targeted lead pipeline they created doubled our customer inquiries in six weeks, leaving our competitors scrambling to keep up.",
               name: "Ava Brennan",
               role: "Co-founder, Stack Shack",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/front-view-business-woman-suit-1600.webp",
@@ -462,9 +462,9 @@ export default function HomePage() {
             }
           ]}
           cta={{
-            title: "Be our next success story.",
-            text: "Tell us what you are building and let's craft something remarkable.",
-            button: "Start a project",
+            title: "Ready to evolve your business?",
+            text: "Tell us about your goals and let's build an online presence that captures targeted leads and outshines competitors.",
+            button: "Evolve Your Brand",
             href: "#contact"
           }}
           dragText="Drag"
@@ -474,13 +474,13 @@ export default function HomePage() {
       {/* 10 CONTACT SPOTLIGHT ROOM */}
       <div id="contact" data-webild-section="ContactSpotlightRoom" data-webild-section-id="ContactSpotlightRoom-1" data-section="contact" data-scene>
         <ContactSpotlightRoom
-          label="Contact"
-          title="Contact us"
-          description="Tell us about the site you want people to fall into. We review every inquiry and reply within 24 hours."
-          email="hello@undertow.studio"
+          label="Get In Touch"
+          title="Start your digital evolution"
+          description="Let's discuss how Evlo can elevate your online presence, generate targeted leads, and drive revenue growth. We reply within 24 hours."
+          email="hello@evlo.co"
           cta={{
-            text: "Start a project",
-            href: "mailto:hello@undertow.studio"
+            text: "Evolve Your Brand",
+            href: "mailto:hello@evlo.co"
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"
