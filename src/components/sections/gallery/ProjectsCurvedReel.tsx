@@ -6,7 +6,7 @@ import ScrollRuler from "@/components/kit/ScrollRuler";
 import { AnimatePresence, motion } from "motion/react";
 import MarkerText from "@/components/kit/MarkerText";
 
-type Project = { name: string; category: string; year: string; imageSrc: string; videoSrc?: string; href: string };
+type Project = { name: string; category: string; year: string; imageSrc: string; videoSrc?: string; href: string; animateScroll?: boolean };
 
 type ProjectsCurvedReelProps = {
   label: string;
@@ -48,6 +48,8 @@ const SCREEN_FRAGMENT = `
   uniform float uOpacity;
   uniform vec2 uSize;
   uniform float uArrow;
+  uniform float uAnimateScroll;
+  uniform float uTime;
   varying vec2 vUv;
   float roundedBox(vec2 p, vec2 b, float r) {
     vec2 q = abs(p) - b + r;
@@ -58,11 +60,33 @@ const SCREEN_FRAGMENT = `
     vec2 ba = b - a;
     return length(pa - ba * clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0));
   }
+  float getScrollProgress(float t) {
+    float cycle = mod(t, 8.0);
+    if (cycle < 0.8) return 0.0;
+    if (cycle < 3.8) {
+      float p = (cycle - 0.8) / 3.0;
+      return p * p * (3.0 - 2.0 * p);
+    }
+    if (cycle < 4.8) return 1.0;
+    if (cycle < 7.8) {
+      float p = (cycle - 4.8) / 3.0;
+      return 1.0 - (p * p * (3.0 - 2.0 * p));
+    }
+    return 0.0;
+  }
   void main() {
     vec2 p = (vUv - 0.5) * uSize;
     float d = roundedBox(p, uSize * 0.5, 0.16);
     float edge = 1.0 - smoothstep(-0.01, 0.01, d);
     vec2 uv = vUv;
+    if (uAnimateScroll > 0.5) {
+      float progress = getScrollProgress(uTime * 0.85);
+      float zoom = 1.45;
+      float ySpan = 1.0 / zoom;
+      float yMaxOffset = 1.0 - ySpan;
+      float curOffset = progress * yMaxOffset;
+      uv.y = (vUv.y * ySpan) + (yMaxOffset - curOffset);
+    }
     vec4 color = texture2D(uMap, uv);
     if (uArrow > 0.001) {
       float frameAspect = uSize.x / uSize.y;
@@ -160,6 +184,7 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
           uOpacity: { value: 1 },
           uSize: { value: new THREE.Vector2(PLANE_W, PLANE_H) },
           uArrow: { value: 0 },
+          uAnimateScroll: { value: item.animateScroll ? 1.0 : 0.0 },
           ...press,
         },
         transparent: true,
@@ -220,7 +245,7 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
     const ro = new ResizeObserver(resize);
     ro.observe(host);
 
-    let visible = false;
+    let visible = true;
     const io = new IntersectionObserver(([e]) => {
       visible = e.isIntersecting;
       if (!visible) screens.forEach(({ video }) => video?.pause());

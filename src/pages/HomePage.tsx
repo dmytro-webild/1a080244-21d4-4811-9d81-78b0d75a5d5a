@@ -154,10 +154,10 @@ export default function HomePage() {
             },
             {
               name: "Breathe Landscaping",
-              category: "breathelandscaping.com · Base Package Level of Service",
+              category: "breathelandscaping.com",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MotqLQwIXrlJGwQ0sytZaXyPYK/uploaded-1796040015015-g69b6cro.png",
+              animateScroll: true,
               href: "https://breathelandscaping.com"
             }
           ]}
