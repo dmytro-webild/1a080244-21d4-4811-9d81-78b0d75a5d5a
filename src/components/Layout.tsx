@@ -132,11 +132,11 @@ export default function Layout() {
             <div>
               <h4 className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">Core Focus</h4>
               <ul className="space-y-2.5 text-sm text-muted-foreground">
-                <li>Digital Presence Evolution</li>
-                <li>Targeted Lead Generation</li>
-                <li>Revenue Acceleration</li>
-                <li>Competitive Differentiators</li>
-                <li>High-Converting Web Architecture</li>
+                <li>Evolving Digital Presence</li>
+                <li>3D Animation Website Build</li>
+                <li>Revenue Accelerator</li>
+                <li>Meta Ads & Google Ads</li>
+                <li>Search Engine Optimization (SEO)</li>
               </ul>
             </div>
 

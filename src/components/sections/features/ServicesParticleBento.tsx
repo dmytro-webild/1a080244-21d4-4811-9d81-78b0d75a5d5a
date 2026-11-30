@@ -17,7 +17,6 @@ type ServicesParticleBentoProps = {
 };
 
 const ease = [0.22, 1, 0.36, 1] as const;
-const SPANS = ["md:col-span-4", "md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-2"];
 
 const DRAW: Record<ServiceIcon, (ctx: CanvasRenderingContext2D) => void> = {
   browser: (ctx) => {
@@ -377,7 +376,7 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
         <div ref={gridRef} className="relative">
           <div ref={hostRef} className="pointer-events-none absolute inset-0 z-10" />
 
-          <ul className="grid grid-cols-1 gap-4 md:grid-cols-6">
+          <ul className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {items.map((item, i) => (
               <motion.li
                 key={item.title}
@@ -385,16 +384,13 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-5%" }}
                 transition={{ duration: 0.9, ease, delay: (i % 3) * 0.08 }}
-                className={
-                  "group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] transition-colors duration-500 hover:border-white/25 hover:bg-white/[0.05] " +
-                  SPANS[i % SPANS.length]
-                }
+                className="group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] transition-colors duration-500 hover:border-white/25 hover:bg-white/[0.05] md:col-span-1"
               >
                 <div
                   ref={(el) => {
                     slotRefs.current[i] = el;
                   }}
-                  className={"relative w-full " + (i === 0 ? "aspect-[16/8]" : "aspect-[16/11]")}
+                  className="relative w-full aspect-[16/10]"
                 >
                   <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.08)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
                 </div>
