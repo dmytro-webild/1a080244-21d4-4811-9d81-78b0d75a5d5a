@@ -38,7 +38,7 @@ export default function Layout() {
   const [copied, setCopied] = useState(false);
 
   const copyEmail = () => {
-    navigator.clipboard.writeText("hello@undertow.studio");
+    navigator.clipboard.writeText("hello@evlo.co");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -47,17 +47,17 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground selection:bg-accent selection:text-white">
       <header data-webild-section="Header">
         <NavbarGlidePill
-          brand="Undertow"
+          brand="Evlo"
           navItems={[
             { name: "Services", href: "#services" },
             { name: "Work", href: "#work" },
-            { name: "Playground", href: "#playground" },
+            { name: "Growth Stack", href: "#playground" },
             { name: "Impact", href: "#impact" },
-            { name: "Process", href: "#process" },
+            { name: "Methodology", href: "#process" },
             { name: "Pricing", href: "#pricing" },
             { name: "Contact", href: "#contact" },
           ]}
-          primaryButton={{ text: "Start a project", href: "#contact" }}
+          primaryButton={{ text: "Evolve Your Brand", href: "#contact" }}
         />
       </header>
 
@@ -75,10 +75,10 @@ export default function Layout() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
                 </span>
-                Now booking Q1 / Q2 2027 projects
+                Now accepting clients for Q1 / Q2 growth sprints
               </div>
               <h2 className="text-3xl md:text-5xl font-heading font-normal tracking-tight text-foreground">
-                Ready to build something unforgettable?
+                Ready to evolve your business &amp; outshine competitors?
               </h2>
             </div>
             <div className="flex items-center gap-4">
@@ -86,10 +86,10 @@ export default function Layout() {
                 onClick={copyEmail}
                 className="btn-secondary rounded-full text-xs font-mono"
               >
-                {copied ? "Copied to clipboard!" : "Copy: hello@undertow.studio"}
+                {copied ? "Copied to clipboard!" : "Copy: hello@evlo.co"}
               </button>
               <a href="#contact" className="btn-primary rounded-full">
-                Start a project <ArrowUpRight className="w-4 h-4" />
+                Evolve Your Brand <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>
           </div>
@@ -110,9 +110,9 @@ export default function Layout() {
           {/* Main Footer Grid */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
             <div className="space-y-4 md:col-span-1">
-              <h3 className="text-2xl font-heading tracking-tight text-foreground">Undertow</h3>
+              <h3 className="text-2xl font-heading tracking-tight text-foreground">Evlo</h3>
               <p className="text-xs text-muted-foreground leading-relaxed max-w-xs">
-                A digital design & engineering studio crafting websites people fall into. Based in Europe, shipping worldwide.
+                A catalyst for professional growth. We evolve business presence online, capture targeted leads, and drive accelerated revenue for market leaders.
               </p>
             </div>
 
@@ -121,28 +121,28 @@ export default function Layout() {
               <ul className="space-y-2.5 text-sm">
                 <li><a href="#services" className="hover:text-accent transition-colors">Services</a></li>
                 <li><a href="#work" className="hover:text-accent transition-colors">Selected Work</a></li>
-                <li><a href="#playground" className="hover:text-accent transition-colors">Interactive Tech Stack</a></li>
+                <li><a href="#playground" className="hover:text-accent transition-colors">Growth Stack</a></li>
                 <li><a href="#impact" className="hover:text-accent transition-colors">Client Impact</a></li>
                 <li><a href="#process" className="hover:text-accent transition-colors">Methodology</a></li>
-                <li><a href="#pricing" className="hover:text-accent transition-colors">Engagement & Pricing</a></li>
+                <li><a href="#pricing" className="hover:text-accent transition-colors">Pricing &amp; Plans</a></li>
               </ul>
             </div>
 
             <div>
-              <h4 className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">Specialties</h4>
+              <h4 className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">Core Focus</h4>
               <ul className="space-y-2.5 text-sm text-muted-foreground">
-                <li>WebGL & 3D Shaders</li>
-                <li>Kinetic Motion Design</li>
-                <li>Headless E-Commerce</li>
-                <li>Editorial Art Direction</li>
-                <li>Full-Stack Development</li>
+                <li>Digital Presence Evolution</li>
+                <li>Targeted Lead Generation</li>
+                <li>Revenue Acceleration</li>
+                <li>Competitive Differentiators</li>
+                <li>High-Converting Web Architecture</li>
               </ul>
             </div>
 
             <div>
-              <h4 className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">Accolades & Recognition</h4>
+              <h4 className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">Proven Growth</h4>
               <p className="text-xs text-muted-foreground leading-relaxed mb-4">
-                14x Awwwards SOTD · 8x FWA of the Month · 12x CSSDA Special Kudos
+                340% Avg Lead Increase · 2.8x Revenue Growth · 100% Market Differentiation
               </p>
               <div className="flex items-center gap-3">
                 <a href="https://twitter.com" target="_blank" rel="noreferrer" className="p-2 rounded-full border border-border text-xs hover:border-accent hover:text-accent transition-colors">
@@ -160,7 +160,7 @@ export default function Layout() {
 
           {/* Bottom Row */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-border/40 text-xs text-muted-foreground font-mono">
-            <div>© 2026 Undertow Studio Ltd. All rights reserved.</div>
+            <div>© 2026 Evlo Agency Ltd. All rights reserved.</div>
             <div className="flex items-center gap-6">
               <span>Privacy Policy</span>
               <span>Terms of Engagement</span>
