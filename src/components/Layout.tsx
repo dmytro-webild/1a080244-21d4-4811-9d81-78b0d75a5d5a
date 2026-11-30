@@ -47,7 +47,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground selection:bg-accent selection:text-white">
       <header data-webild-section="Header">
         <NavbarGlidePill
-          brand="Evlo"
+          brand="Evlo Digital"
           navItems={[
             { name: "Services", href: "#services" },
             { name: "Work", href: "#work" },
@@ -110,7 +110,7 @@ export default function Layout() {
           {/* Main Footer Grid */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
             <div className="space-y-4 md:col-span-1">
-              <h3 className="text-2xl font-heading tracking-tight text-foreground">Evlo</h3>
+              <h3 className="text-2xl font-heading tracking-tight text-foreground">Evlo Digital</h3>
               <p className="text-xs text-muted-foreground leading-relaxed max-w-xs">
                 A catalyst for professional growth. We evolve business presence online, capture targeted leads, and drive accelerated revenue for market leaders.
               </p>
@@ -160,7 +160,7 @@ export default function Layout() {
 
           {/* Bottom Row */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-border/40 text-xs text-muted-foreground font-mono">
-            <div>© 2026 Evlo Agency Ltd. All rights reserved.</div>
+            <div>© 2026 Evlo Digital Agency Ltd. All rights reserved.</div>
             <div className="flex items-center gap-6">
               <span>Privacy Policy</span>
               <span>Terms of Engagement</span>
