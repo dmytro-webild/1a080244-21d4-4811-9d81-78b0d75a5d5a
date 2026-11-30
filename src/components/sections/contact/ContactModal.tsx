@@ -188,20 +188,14 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
               <label htmlFor="modal-service" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Service Interested In <span className="text-accent">*</span>
               </label>
-              <select
+              <input
+                type="text"
                 id="modal-service"
                 name="service"
                 required
-                defaultValue=""
-                className="w-full rounded-xl border border-white/15 bg-neutral-900 px-4 py-2.5 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-              >
-                <option value="" disabled className="bg-neutral-900 text-white/50">Select service focus</option>
-                <option value="Evolving Digital Presence" className="bg-neutral-900 text-white">Evolving Digital Presence</option>
-                <option value="3D Animation Website Build" className="bg-neutral-900 text-white">3D Animation Website Build</option>
-                <option value="Revenue Accelerator" className="bg-neutral-900 text-white">Revenue Accelerator</option>
-                <option value="All Three / Complete Evolution" className="bg-neutral-900 text-white">All Three / Complete Evolution</option>
-                <option value="Other / Bespoke Request" className="bg-neutral-900 text-white">Other / Bespoke Request</option>
-              </select>
+                placeholder="e.g. Website design, custom features, lead generation..."
+                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
+              />
             </div>
 
             {/* Budget */}
