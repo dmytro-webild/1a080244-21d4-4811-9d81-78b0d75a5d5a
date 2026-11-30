@@ -32,9 +32,9 @@ type PricingFlipTicketsProps = {
 const EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
 const DEFAULT_ITEMS: Ticket[] = [
-  { title: "Starter", description: "A clear first step, *done properly*.", features: ["One focused deliverable", "Two rounds of changes"], price: "£900", note: "Made by hand" },
-  { title: "Complete", description: "Everything you need, *start to finish*.", features: ["Full scope", "Priority support"], price: "£2,400", featured: true, cta: { text: "Book a call", href: "#contact" }, note: "Most chosen" },
-  { title: "Ongoing", description: "We stay on and *keep it growing*.", features: ["Monthly care", "Seasonal reviews"], price: "£300", note: "Cancel any time" },
+  { title: "Evolving Digital Presence", description: "Unique & professional web design to attract traffic.", features: ["Custom web design", "Responsive desktop & mobile", "SEO foundation", "Page speed optimization"], cta: { text: "Evolve My Brand", href: "#contact" }, note: "Essential Foundation" },
+  { title: "3D Animation Website Build", description: "State-of-the-art web development with 3D animation.", features: ["Everything in Digital Presence", "3D WebGL graphics", "Interactive scene motion", "Smooth scroll animations", "Visual storytelling", "Standout brand positioning"], featured: true, cta: { text: "Evolve My Brand", href: "#contact" }, note: "Most Popular" },
+  { title: "Revenue Accelerator", description: "Lead generation, Meta & Google Ads, and SEO.", features: ["Everything in 3D Build", "Meta & Google Ads campaigns", "Targeted lead generation", "Search engine optimization", "Conversion rate optimization", "Custom CRM & lead workflows", "Revenue telemetry dashboard", "Dedicated strategy support"], cta: { text: "Evolve My Brand", href: "#contact" }, note: "Maximum Impact" },
 ];
 
 const hash = (value: string) => {
@@ -208,14 +208,22 @@ const PricingFlipTickets = ({
                           </div>
                         </div>
                       )}
-                      {item.cta && (plans || item.featured) ? (
+                      {item.cta ? (
                         <div data-button="block" className="flex">
                           <a
                             href={item.cta.href}
+                            data-open-contact="true"
+                            onClick={(e) => {
+                              if (item.cta?.href === "#contact") {
+                                e.preventDefault();
+                                window.dispatchEvent(new CustomEvent("open-contact-modal"));
+                              }
+                            }}
                             className={cn(
-                              "btn-primary w-full",
-                              plans && "flex h-10 items-center justify-center rounded-[var(--radius-button,999px)] px-5 text-[0.8125rem] font-medium",
-                              plans && (item.featured ? "bg-primary-foreground text-primary" : "bg-primary text-primary-foreground"),
+                              "btn-primary w-full cursor-pointer text-center flex h-10 items-center justify-center rounded-[var(--radius-button,999px)] px-5 text-[0.8125rem] font-medium transition-transform hover:scale-[1.02]",
+                              item.featured
+                                ? "bg-primary text-primary-foreground hover:opacity-90"
+                                : "bg-primary/80 text-primary-foreground hover:bg-primary"
                             )}
                           >
                             {item.cta.text}
