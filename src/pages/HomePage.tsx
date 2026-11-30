@@ -1,7 +1,6 @@
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
 import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
 import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
-import TestimonialDragCarousel from "@/components/sections/testimonial/TestimonialDragCarousel";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
 import WavyMarquee from "@/components/showcase/WavyMarquee";
 import ThrowableTagPile from "@/components/animation/ThrowableTagPile";
@@ -385,75 +384,7 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 09 TESTIMONIALS DRAG CAROUSEL */}
-      <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
-        <TestimonialDragCarousel
-          label="Success Stories"
-          title="Founders on their Evlo Digital evolution"
-          description="Hear how business leaders used Evlo Digital to evolve their online presence, generate targeted leads, and achieve unprecedented revenue growth."
-          items={[
-            {
-              quote: "Evlo Digital completely evolved our online presence. We went from blending in with our rivals to generating 280% more qualified leads in the first 90 days. They are a true catalyst for professional growth.",
-              name: "Julien Moreau",
-              role: "Founder & CEO, Vauclair",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
-              link: {
-                text: "View Case Study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "Our previous website was holding us back against larger competitors. Evlo Digital gave us a commanding digital presence that immediately drove a 310% increase in direct, high-margin revenue.",
-              name: "Elena Rossi",
-              role: "Owner, Villa Solenne",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-woman-with-curly-hair-1600.webp",
-              link: {
-                text: "View Case Study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "Evlo Digital acted as an invaluable growth partner. The lead architecture they built resulted in a 45% surge in enterprise trials within weeks of launch.",
-              name: "Sophie Lang",
-              role: "COO, Keel",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/businesswoman-happy-be-back-work-1600.webp",
-              link: {
-                text: "View Case Study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "Before working with Evlo Digital, prospects frequently compared us to low-cost alternatives. Evlo Digital redefined our positioning—we stand out clearly, and revenue has grown by 190%.",
-              name: "Marcus Hale",
-              role: "Managing Director, Showroom 911",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/side-view-smiley-man-working-desk-1600.webp",
-              link: {
-                text: "Read case study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "Evlo Digital transformed our business online. The targeted lead pipeline they created doubled our customer inquiries in six weeks, leaving our competitors scrambling to keep up.",
-              name: "Ava Brennan",
-              role: "Co-founder, Stack Shack",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/front-view-business-woman-suit-1600.webp",
-              link: {
-                text: "Read case study",
-                href: "#work"
-              }
-            }
-          ]}
-          cta={{
-            title: "Ready to evolve your business?",
-            text: "Tell us about your goals and let's build an online presence that captures targeted leads and outshines competitors.",
-            button: "Evolve My Brand",
-            href: "#contact"
-          }}
-          dragText="Drag"
-        />
-      </div>
-
-      {/* 10 CONTACT SPOTLIGHT ROOM */}
+      {/* 09 CONTACT SPOTLIGHT ROOM */}
       <div id="contact" data-webild-section="ContactSpotlightRoom" data-webild-section-id="ContactSpotlightRoom-1" data-section="contact" data-scene>
         <ContactSpotlightRoom
           label="Get In Touch"
