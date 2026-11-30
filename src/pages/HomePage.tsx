@@ -337,50 +337,49 @@ export default function HomePage() {
       <div id="pricing" data-webild-section="PricingFlipTickets" data-webild-section-id="PricingFlipTickets-1" data-section="pricing" className="py-24 md:py-36 bg-card/20 border-t border-border/50">
         <PricingFlipTickets
           label="Strategic Investment"
-          priceLabel="Starting at"
           items={[
             {
-              title: "Evolution Sprint",
-              description: "A rapid 2-week transformation designed to re-align your flagship touchpoint and convert traffic into leads.",
-              price: "$4,800",
-              period: "flat rate",
+              title: "Evolving Digital Presence",
+              description: "Creation of a unique and professional website designed to attract traffic and act as a commanding showcase of your work.",
+              note: "Essential Foundation",
               features: [
-                "1 flagship page evolution",
-                "Targeted lead capture funnel",
-                "Competitor separation audit",
-                "Full mobile & desktop optimization",
-                "10-day rapid delivery"
+                "Creation of a unique & professional custom website",
+                "High-converting showcase for quality of work & assets",
+                "Full mobile, tablet & desktop responsive optimization",
+                "Search engine friendly architecture & speed optimization"
               ],
-              cta: { text: "Book an Evolution Sprint", href: "#contact" }
+              cta: { text: "Evolve My Brand", href: "#contact" }
             },
             {
-              title: "Complete Growth Engine",
-              description: "End-to-end digital presence evolution, bespoke brand positioning, lead architecture, and revenue optimization.",
-              price: "$14,500",
-              period: "flat rate",
+              title: "3D Animation Website Build",
+              description: "State-of-the-art website development featuring high-performance 3D animation engineered to stand out.",
+              note: "Most Popular",
               featured: true,
               features: [
-                "Full digital presence evolution (up to 8 pages)",
-                "Targeted lead generation system",
-                "Competitive positioning framework",
-                "Revenue & CRO analytics telemetry",
-                "90-day growth warranty & support"
+                "Includes everything in Evolving Digital Presence",
+                "State-of-the-art 3D website design & development",
+                "Custom interactive 3D graphics & scene motion",
+                "Smooth scroll-driven animations & visual storytelling",
+                "High-performance WebGL & GPU-accelerated motion",
+                "Commanding brand positioning engineered to stand out"
               ],
-              cta: { text: "Start Complete Evolution", href: "#contact" }
+              cta: { text: "Evolve My Brand", href: "#contact" }
             },
             {
-              title: "Growth Retainer",
-              description: "Continuous design, lead generation optimization, and growth engineering for scaling businesses.",
-              price: "$7,200",
-              period: "/ month",
+              title: "Revenue Accelerator",
+              description: "Targeted lead generation through high-converting web development, Meta ads, Google ads, and SEO engineered to drive revenue.",
+              note: "Maximum Impact",
               features: [
-                "Dedicated Evlo Digital growth team",
-                "Monthly CRO & lead funnels optimization",
-                "Competitor tracking & market adaptation",
-                "Priority Slack channel & growth reviews",
-                "Flexible month-to-month agreement"
+                "Includes full 3D Animation Website Build",
+                "Meta Ads & Google Ads campaign design & setup",
+                "Targeted lead generation & multi-channel funnel architecture",
+                "Advanced Search Engine Optimization (SEO) strategy",
+                "Conversion Rate Optimization (CRO) & telemetry tracking",
+                "Automated lead capture & CRM workflow integration",
+                "Dedicated revenue analytics & growth reporting dashboard",
+                "Continuous strategy, performance tweaks & priority support"
               ],
-              cta: { text: "Join Growth Retainer", href: "#contact" }
+              cta: { text: "Evolve My Brand", href: "#contact" }
             }
           ]}
         />
