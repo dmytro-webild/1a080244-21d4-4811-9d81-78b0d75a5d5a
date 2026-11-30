@@ -57,7 +57,7 @@ export default function Layout() {
             { name: "Pricing", href: "#pricing" },
             { name: "Contact", href: "#contact" },
           ]}
-          primaryButton={{ text: "Evolve Your Brand", href: "#contact" }}
+          primaryButton={{ text: "Evolve My Brand", href: "#contact" }}
         />
       </header>
 
@@ -89,7 +89,7 @@ export default function Layout() {
                 {copied ? "Copied to clipboard!" : "Copy: hello@evlo.co"}
               </button>
               <a href="#contact" className="btn-primary rounded-full">
-                Evolve Your Brand <ArrowUpRight className="w-4 h-4" />
+                Evolve My Brand <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>
           </div>

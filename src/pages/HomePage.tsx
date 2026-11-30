@@ -285,7 +285,7 @@ export default function HomePage() {
             }
           ]}
           primaryButton={{ text: "Explore Client Evolutions", href: "#work" }}
-          secondaryButton={{ text: "Evolve Your Brand", href: "#contact" }}
+          secondaryButton={{ text: "Evolve My Brand", href: "#contact" }}
         />
       </div>
 
@@ -464,7 +464,7 @@ export default function HomePage() {
           cta={{
             title: "Ready to evolve your business?",
             text: "Tell us about your goals and let's build an online presence that captures targeted leads and outshines competitors.",
-            button: "Evolve Your Brand",
+            button: "Evolve My Brand",
             href: "#contact"
           }}
           dragText="Drag"
