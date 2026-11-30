@@ -76,13 +76,13 @@ export default function HomePage() {
           speed={70}
           items={[
             { text: "✦ Evolving Digital Presence" },
+            { text: "✦ 3D Animation Website Build" },
+            { text: "✦ Revenue Accelerator" },
+            { text: "✦ Meta Ads & Google Ads" },
             { text: "✦ Targeted Lead Generation" },
-            { text: "✦ Accelerated Revenue Growth" },
-            { text: "✦ Catalyst for Professional Growth" },
-            { text: "✦ Differentiate From Competitors" },
-            { text: "✦ High-Converting Web Architecture" },
-            { text: "✦ Strategic Market Positioning" },
-            { text: "✦ Data-Driven Growth Telemetry" },
+            { text: "✦ Search Engine Optimization (SEO)" },
+            { text: "✦ Unique & Professional Design" },
+            { text: "✦ State-of-the-Art Web Development" },
           ]}
         />
       </div>
@@ -92,57 +92,40 @@ export default function HomePage() {
         <ServicesParticleBento
           label="Capabilities"
           title="How we evolve your business"
-          description="Full-spectrum digital evolution designed to elevate your brand authority, capture targeted leads, and maximize revenue growth."
+          description="Consolidated growth engineering designed to elevate your brand presence, create unforgettable state-of-the-art web experiences, and drive measurable revenue."
           items={[
             {
-              title: "Digital Presence Evolution",
-              description: "Transform outdated sites into high-impact digital destinations that command respect and position you as an undisputed market leader.",
+              title: "Evolving Digital Presence",
+              description: "Creation of a unique and professional website to attract targeted traffic and serve as a commanding showcase for your quality of work.",
               tags: [
-                "Visual Strategy",
-                "Brand Elevation",
-                "Market Authority"
+                "Unique Web Design",
+                "Traffic Attraction",
+                "Quality Showcase",
+                "Brand Elevation"
               ],
               icon: "browser"
             },
             {
-              title: "Targeted Lead Generation",
-              description: "Friction-free lead funnels, high-intent landing pages, and smart capture flows engineered to turn qualified prospects into clients.",
+              title: "3D Animation Website Build",
+              description: "State-of-the-art website development featuring high-performance 3D animation designed to stand out and captivate decision makers.",
               tags: [
-                "Lead Funnels",
-                "CRO Systems",
-                "Pipeline Growth"
-              ],
-              icon: "growth"
-            },
-            {
-              title: "Revenue Acceleration",
-              description: "Transform traffic into measurable enterprise value. Optimized checkout paths, higher order values, and revenue telemetry.",
-              tags: [
-                "Revenue Strategy",
-                "Conversion Flow",
-                "ROI Tracking"
+                "3D Animation",
+                "State-of-the-Art",
+                "Interactive Motion",
+                "Standout Visuals"
               ],
               icon: "code"
             },
             {
-              title: "Competitive Differentiators",
-              description: "Stand out sharply in crowded markets. We uncover your unique edge so competitors simply cannot compete for your target clients.",
+              title: "Revenue Accelerator",
+              description: "Targeted lead generation through high-converting website development, Meta ads, Google ads, and SEO engineered to increase revenue.",
               tags: [
-                "Positioning",
-                "Brand Distinction",
-                "Competitive Edge"
+                "Lead Generation",
+                "Meta Ads",
+                "Google Ads",
+                "SEO & Scaling"
               ],
-              icon: "nib"
-            },
-            {
-              title: "Growth Catalyst & SEO",
-              description: "Search engine dominance, ultra-fast performance, and steady telemetry optimization cycles that drive sustainable revenue growth.",
-              tags: [
-                "SEO Dominance",
-                "Performance Ops",
-                "Scale Systems"
-              ],
-              icon: "bag"
+              icon: "growth"
             }
           ]}
         />
@@ -232,22 +215,22 @@ export default function HomePage() {
           <div className="h-[360px] md:h-[480px] w-full rounded-2xl border border-border/70 bg-background/60 p-4 relative shadow-2xl">
             <ThrowableTagPile
               tags={[
+                "Evolving Digital Presence",
+                "3D Animation Build",
+                "Revenue Accelerator",
+                "Meta Ads",
+                "Google Ads",
+                "SEO Dominance",
                 "Targeted Lead Gen",
-                "Revenue Acceleration",
-                "Digital Evolution",
-                "Competitive Advantage",
-                "High-Intent Funnels",
+                "Unique Web Design",
+                "Quality Showcase",
+                "State-of-the-Art UX",
                 "Brand Authority",
                 "CRO Systems",
-                "Professional Growth",
-                "SEO Dominance",
-                "Bespoke Engineering",
                 "60FPS Motion",
-                "Interactive UX",
+                "Interactive Visuals",
                 "Analytics Telemetry",
-                "Market Distinction",
-                "TypeScript Strict",
-                "Growth Catalyst"
+                "Market Distinction"
               ]}
               className="h-full"
             />
@@ -310,25 +293,25 @@ export default function HomePage() {
                 step: "01",
                 icon: Compass,
                 title: "Competitive Audit & Strategy",
-                description: "We analyze your target market, buyer personas, and key competitors to pinpoint distinct positioning angles and growth opportunities."
+                description: "We analyze your market position, target audience, and growth targets to establish a clear roadmap for your digital evolution."
               },
               {
                 step: "02",
                 icon: Layers,
-                title: "Digital Presence Evolution",
-                description: "We craft a premium visual identity and bespoke digital interface that commands authority and differentiates you from market rivals."
+                title: "Evolving Digital Presence",
+                description: "We craft a unique and professional website designed to attract traffic and act as a commanding showcase of your work."
               },
               {
                 step: "03",
                 icon: Cpu,
-                title: "Targeted Lead Architecture",
-                description: "We engineer high-converting lead funnels, frictionless conversion flows, and automated CRM telemetry to capture qualified prospects."
+                title: "3D Animation Website Build",
+                description: "We build state-of-the-art web experiences featuring interactive 3D motion engineered to make your brand stand out."
               },
               {
                 step: "04",
                 icon: Rocket,
-                title: "Revenue Scale & Launch",
-                description: "We optimize performance, deploy search authority strategies, and continuously refine conversion paths for ongoing revenue growth."
+                title: "Revenue Accelerator",
+                description: "We deploy targeted lead generation, Meta ads, Google ads, and SEO strategies to systematically drive revenue growth."
               }
             ].map((item, idx) => (
               <AppearOnScroll key={item.step} delay={idx * 0.1}>
