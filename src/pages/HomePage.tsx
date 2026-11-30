@@ -153,20 +153,12 @@ export default function HomePage() {
               href: "#contact"
             },
             {
-              name: "Weeby",
-              category: "DTC Beverage · Competitive Differentiation",
+              name: "Breathe Landscaping",
+              category: "breathelandscaping.com · Base Package Level of Service",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
-              href: "#contact"
-            },
-            {
-              name: "Funkel",
-              category: "Craft Beverage · Brand Presence Evolution",
-              year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
-              href: "#contact"
+              href: "https://breathelandscaping.com"
             },
             {
               name: "Solenne",
@@ -174,22 +166,6 @@ export default function HomePage() {
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
-              href: "#contact"
-            },
-            {
-              name: "Keel",
-              category: "Enterprise SaaS · +45% Lead Conversion",
-              year: "2025",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
-              href: "#contact"
-            },
-            {
-              name: "Stack Shack",
-              category: "Hospitality Group · Local Market Dominance",
-              year: "2025",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
               href: "#contact"
             }
           ]}
