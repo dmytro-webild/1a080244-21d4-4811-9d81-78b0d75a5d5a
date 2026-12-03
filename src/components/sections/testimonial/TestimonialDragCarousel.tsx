@@ -97,7 +97,7 @@ const TestimonialDragCarousel = ({ label, title, description, items, cta, dragTe
   };
 
   return (
-    <section className="relative overflow-hidden bg-black py-28 text-white md:py-40" aria-label={label}>
+    <section className="relative overflow-hidden bg-background py-28 text-white md:py-40" aria-label={label}>
       <div className="mx-auto mb-12 flex max-w-[70em] flex-col gap-4 px-6 md:mb-16 md:px-[10vw] md:max-w-none">
         <p className="text-xs uppercase tracking-[0.25em] text-white/50">{label}</p>
         <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3rem,7vw,7rem)] leading-[0.9] tracking-tight">

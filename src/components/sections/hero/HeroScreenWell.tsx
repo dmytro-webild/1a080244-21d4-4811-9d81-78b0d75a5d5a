@@ -241,18 +241,18 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
     const budget = frameBudget();
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.setClearColor(0x000000, 1);
+    renderer.setClearColor(0x2b2d36, 1);
     host.appendChild(renderer.domElement);
     renderer.domElement.style.cssText = "width:100%;height:100%;display:block";
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.Fog(0x000000, 3, 26);
+    scene.fog = new THREE.Fog(0x2b2d36, 3, 26);
 
     const camera = new THREE.PerspectiveCamera(62, 1, 0.05, 80);
 
     const shaft = new THREE.Mesh(
       new THREE.CylinderGeometry(RADIUS + 0.05, RADIUS + 0.05, topY - floorY + 4, 48, 1, true),
-      new THREE.MeshBasicMaterial({ color: 0x000000, side: THREE.BackSide, depthTest: false })
+      new THREE.MeshBasicMaterial({ color: 0x2b2d36, side: THREE.BackSide, depthTest: false })
     );
     shaft.position.y = (topY + floorY) / 2;
     shaft.renderOrder = 0;
@@ -703,11 +703,11 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   }, [screens, chapters]);
 
   return (
-    <section ref={sectionRef} className="relative bg-black" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
+    <section ref={sectionRef} className="relative bg-background" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
 
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,2,6,0.75)_100%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(43,45,54,0.75)_100%)]" />
 
         <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 px-6 text-center">
           <p className="text-platinum font-(family-name:--font-heading) text-[clamp(1.75rem,3vw,2.5rem)] leading-none tracking-tight">{brand}</p>
@@ -779,7 +779,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
           </p>
         </div>
 
-        <div ref={fadeRef} className="pointer-events-none absolute inset-0 bg-black opacity-0" />
+        <div ref={fadeRef} className="pointer-events-none absolute inset-0 bg-background opacity-0" />
       </div>
     </section>
   );
