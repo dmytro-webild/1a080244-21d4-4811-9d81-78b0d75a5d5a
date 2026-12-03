@@ -84,12 +84,12 @@ function makeLogoGeometry(count: number, width: number) {
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
 
-    // Clean, bold 3D particle wordmark for Evlo
+    // Clean, bold 3D particle wordmark for evlo
     ctx.font = "900 144px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif";
     ctx.lineWidth = 18;
     ctx.lineJoin = "round";
-    ctx.strokeText("Evlo", 256, 256);
-    ctx.fillText("Evlo", 256, 256);
+    ctx.strokeText("evlo", 256, 256);
+    ctx.fillText("evlo", 256, 256);
   };
 
   const canvas = document.createElement("canvas");
