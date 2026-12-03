@@ -89,31 +89,31 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
     <div
       aria-modal="true"
       role="dialog"
-      className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 overflow-y-auto bg-black/50 backdrop-blur-md transition-opacity duration-300 animate-in fade-in"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 overflow-y-auto bg-black/80 backdrop-blur-md transition-opacity duration-300 animate-in fade-in"
       onClick={(e) => {
         if (e.target === e.currentTarget) handleClose();
       }}
     >
-      <div className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl border border-black/15 bg-white p-6 sm:p-8 md:p-10 text-black shadow-2xl backdrop-blur-2xl transition-all scale-100">
+      <div className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl border border-white/20 bg-neutral-950 p-6 sm:p-8 md:p-10 text-white shadow-2xl backdrop-blur-2xl transition-all scale-100">
         {/* Close button */}
         <button
           type="button"
           onClick={handleClose}
           aria-label="Close modal"
-          className="absolute top-5 right-5 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/5 text-black/70 hover:bg-black/10 hover:text-black transition-colors cursor-pointer"
+          className="absolute top-5 right-5 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white/70 hover:bg-white/20 hover:text-white transition-colors cursor-pointer"
         >
           <X className="w-5 h-5" />
         </button>
 
         {/* Modal Header */}
         <div className="space-y-3 pr-8 mb-8">
-          <div className="inline-flex items-center gap-2 rounded-full border border-black/15 bg-black/5 px-3 py-1 text-xs font-mono text-accent backdrop-blur-md">
+          <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-mono text-accent backdrop-blur-md">
             <Sparkles className="w-3.5 h-3.5 text-accent" /> Start Your Evolution
           </div>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-normal tracking-tight text-black">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-normal tracking-tight text-white">
             Book a Call
           </h2>
-          <p className="text-xs sm:text-sm text-black/70 leading-relaxed">
+          <p className="text-xs sm:text-sm text-white/70 leading-relaxed">
             Provide your details below to schedule your brand evolution consultation. We reply within 24 hours.
           </p>
         </div>
@@ -125,7 +125,7 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
             {/* Name */}
             <div className="space-y-1.5">
-              <label htmlFor="modal-name" className="block text-xs font-mono uppercase tracking-wider text-black/80">
+              <label htmlFor="modal-name" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Name <span className="text-accent">*</span>
               </label>
               <input
@@ -134,13 +134,13 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 name="name"
                 required
                 placeholder="e.g. Sarah Jenkins"
-                className="w-full rounded-xl border border-black/15 bg-black/[0.02] px-4 py-2.5 text-sm text-black placeholder-black/40 transition-all focus:border-accent focus:bg-white focus:outline-none focus:ring-1 focus:ring-accent"
+                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
               />
             </div>
 
             {/* Mobile Number */}
             <div className="space-y-1.5">
-              <label htmlFor="modal-mobile" className="block text-xs font-mono uppercase tracking-wider text-black/80">
+              <label htmlFor="modal-mobile" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Mobile Number <span className="text-accent">*</span>
               </label>
               <input
@@ -149,13 +149,13 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 name="mobile"
                 required
                 placeholder="e.g. +61 412 345 678"
-                className="w-full rounded-xl border border-black/15 bg-black/[0.02] px-4 py-2.5 text-sm text-black placeholder-black/40 transition-all focus:border-accent focus:bg-white focus:outline-none focus:ring-1 focus:ring-accent"
+                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
               />
             </div>
 
             {/* Business Name */}
             <div className="space-y-1.5">
-              <label htmlFor="modal-business" className="block text-xs font-mono uppercase tracking-wider text-black/80">
+              <label htmlFor="modal-business" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Business Name <span className="text-accent">*</span>
               </label>
               <input
@@ -164,13 +164,13 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 name="business_name"
                 required
                 placeholder="e.g. Acme Innovations Ltd"
-                className="w-full rounded-xl border border-black/15 bg-black/[0.02] px-4 py-2.5 text-sm text-black placeholder-black/40 transition-all focus:border-accent focus:bg-white focus:outline-none focus:ring-1 focus:ring-accent"
+                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
               />
             </div>
 
             {/* Email Address */}
             <div className="space-y-1.5">
-              <label htmlFor="modal-email" className="block text-xs font-mono uppercase tracking-wider text-black/80">
+              <label htmlFor="modal-email" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Email Address <span className="text-accent">*</span>
               </label>
               <input
@@ -179,13 +179,13 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 name="email"
                 required
                 placeholder="e.g. sarah@acme.com"
-                className="w-full rounded-xl border border-black/15 bg-black/[0.02] px-4 py-2.5 text-sm text-black placeholder-black/40 transition-all focus:border-accent focus:bg-white focus:outline-none focus:ring-1 focus:ring-accent"
+                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
               />
             </div>
 
             {/* Service Interested In */}
             <div className="space-y-1.5">
-              <label htmlFor="modal-service" className="block text-xs font-mono uppercase tracking-wider text-black/80">
+              <label htmlFor="modal-service" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Service Interested In <span className="text-accent">*</span>
               </label>
               <input
@@ -194,13 +194,13 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 name="service"
                 required
                 placeholder="e.g. Website design, custom features, lead generation..."
-                className="w-full rounded-xl border border-black/15 bg-black/[0.02] px-4 py-2.5 text-sm text-black placeholder-black/40 transition-all focus:border-accent focus:bg-white focus:outline-none focus:ring-1 focus:ring-accent"
+                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
               />
             </div>
 
             {/* Budget */}
             <div className="space-y-1.5">
-              <label htmlFor="modal-budget" className="block text-xs font-mono uppercase tracking-wider text-black/80">
+              <label htmlFor="modal-budget" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Budget <span className="text-accent">*</span>
               </label>
               <select
@@ -208,38 +208,38 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 name="budget"
                 required
                 defaultValue=""
-                className="w-full rounded-xl border border-black/15 bg-white px-4 py-2.5 text-sm text-black transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+                className="w-full rounded-xl border border-white/15 bg-neutral-900 px-4 py-2.5 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
               >
-                <option value="" disabled className="bg-white text-black/50">Select budget range</option>
-                <option value="Under $5,000" className="bg-white text-black">Under $5,000</option>
-                <option value="$5,000 - $15,000" className="bg-white text-black">$5,000 - $15,000</option>
-                <option value="$15,000 - $30,000" className="bg-white text-black">$15,000 - $30,000</option>
-                <option value="$30,000+" className="bg-white text-black">$30,000+</option>
+                <option value="" disabled className="bg-neutral-900 text-white/50">Select budget range</option>
+                <option value="Under $5,000" className="bg-neutral-900 text-white">Under $5,000</option>
+                <option value="$5,000 - $15,000" className="bg-neutral-900 text-white">$5,000 - $15,000</option>
+                <option value="$15,000 - $30,000" className="bg-neutral-900 text-white">$15,000 - $30,000</option>
+                <option value="$30,000+" className="bg-neutral-900 text-white">$30,000+</option>
               </select>
             </div>
           </div>
 
           {/* Optional Details */}
           <div className="space-y-1.5">
-            <label htmlFor="modal-details" className="block text-xs font-mono uppercase tracking-wider text-black/80">
-              Project Details / Goals <span className="text-black/40">(Optional)</span>
+            <label htmlFor="modal-details" className="block text-xs font-mono uppercase tracking-wider text-white/80">
+              Project Details / Goals <span className="text-white/40">(Optional)</span>
             </label>
             <textarea
               id="modal-details"
               name="details"
               rows={3}
               placeholder="Tell us about your business goals, target audience, or current online presence..."
-              className="w-full rounded-xl border border-black/15 bg-black/[0.02] px-4 py-2.5 text-sm text-black placeholder-black/40 transition-all focus:border-accent focus:bg-white focus:outline-none focus:ring-1 focus:ring-accent resize-none"
+              className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent resize-none"
             />
           </div>
 
           {/* Status alerts */}
           {form.sent && (
-            <div className="flex items-start gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 text-emerald-800 text-sm">
-              <CheckCircle2 className="w-5 h-5 shrink-0 text-emerald-600 mt-0.5" />
+            <div className="flex items-start gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 text-emerald-300 text-sm">
+              <CheckCircle2 className="w-5 h-5 shrink-0 text-emerald-400 mt-0.5" />
               <div>
                 <p className="font-semibold">Details submitted successfully!</p>
-                <p className="text-xs text-emerald-700 mt-1">
+                <p className="text-xs text-emerald-300/80 mt-1">
                   Thank you. We have received your information and will contact you directly via phone/email to schedule your brand evolution consultation.
                 </p>
               </div>
@@ -247,11 +247,11 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
           )}
 
           {form.failed && (
-            <div className="flex items-start gap-3 rounded-xl border border-rose-500/30 bg-rose-500/10 p-4 text-rose-800 text-sm">
-              <AlertCircle className="w-5 h-5 shrink-0 text-rose-600 mt-0.5" />
+            <div className="flex items-start gap-3 rounded-xl border border-rose-500/30 bg-rose-500/10 p-4 text-rose-300 text-sm">
+              <AlertCircle className="w-5 h-5 shrink-0 text-rose-400 mt-0.5" />
               <div>
                 <p className="font-semibold">Unable to submit form</p>
-                <p className="text-xs text-rose-700 mt-1">
+                <p className="text-xs text-rose-300/80 mt-1">
                   {form.error || "Please check your information and try again."}
                 </p>
               </div>
@@ -276,7 +276,7 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
               )}
             </button>
 
-            <div className="flex items-center gap-3 text-xs text-black/50 font-mono">
+            <div className="flex items-center gap-3 text-xs text-white/50 font-mono">
               <span className="flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5 text-accent" /> Confidential &amp; secure
               </span>

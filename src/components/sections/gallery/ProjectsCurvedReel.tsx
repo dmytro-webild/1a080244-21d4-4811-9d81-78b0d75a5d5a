@@ -389,16 +389,16 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
   const rulerLabels = useMemo(() => items.map((item) => item.name), [items]);
 
   return (
-    <section ref={sectionRef} className="relative bg-white text-black" style={{ height: `${items.length * 100}svh` }} aria-label={label}>
+    <section ref={sectionRef} className="relative bg-black text-white" style={{ height: `${items.length * 100}svh` }} aria-label={label}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={hostRef} className="absolute inset-0" />
 
-        <p className="pointer-events-none absolute left-6 top-8 text-xs uppercase tracking-[0.25em] text-black/50 md:left-10 md:top-10">{label}</p>
+        <p className="pointer-events-none absolute left-6 top-8 text-xs uppercase tracking-[0.25em] text-white/50 md:left-10 md:top-10">{label}</p>
 
         <ScrollRuler sectionRef={sectionRef} labels={rulerLabels} progressRef={progressRef} activeRef={activeRef} className="scroll-ruler--inline" />
 
         <div className="absolute inset-x-6 bottom-16 flex flex-col items-start gap-4 md:inset-x-auto md:bottom-auto md:left-[58%] md:top-1/2 md:-translate-y-1/2">
-          <p className="font-mono text-xs tracking-[0.2em] text-black/50">
+          <p className="font-mono text-xs tracking-[0.2em] text-white/50">
             {String(active + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}
           </p>
           <div className="relative">
@@ -416,14 +416,14 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
             </AnimatePresence>
           </div>
           <div className="flex flex-wrap gap-2">
-            <p className="rounded-full border border-black/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-black/75">
+            <p className="rounded-full border border-white/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-white/75">
               {project.category}
             </p>
-            <p className="rounded-full border border-black/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-black/75">
+            <p className="rounded-full border border-white/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-white/75">
               {project.year}
             </p>
           </div>
-          <a href={project.href} className="mt-2 rounded-full bg-black px-6 py-3 text-sm font-medium text-white transition-transform duration-300 hover:scale-[1.04]">
+          <a href={project.href} className="mt-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.04]">
             {linkText}
           </a>
         </div>

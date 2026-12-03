@@ -363,14 +363,14 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
   }, [items]);
 
   return (
-    <section aria-label={label} className="relative bg-white px-6 py-28 text-black md:px-12 md:py-40">
+    <section aria-label={label} className="relative bg-black px-6 py-28 text-white md:px-12 md:py-40">
       <div className="mx-auto flex max-w-6xl flex-col gap-14 md:gap-20">
         <div className="flex flex-col gap-6 md:max-w-3xl">
-          <p className="text-xs uppercase tracking-[0.25em] text-black/50">{label}</p>
+          <p className="text-xs uppercase tracking-[0.25em] text-white/50">{label}</p>
           <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3rem,7vw,7rem)] leading-[0.9] tracking-tight">
             {title}
           </MarkerText>
-          <p className="max-w-xl text-base text-black/60 md:text-lg">{description}</p>
+          <p className="max-w-xl text-base text-white/60 md:text-lg">{description}</p>
         </div>
 
         <div ref={gridRef} className="relative">
@@ -384,7 +384,7 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-5%" }}
                 transition={{ duration: 0.9, ease, delay: (i % 3) * 0.08 }}
-                className="group relative flex flex-col overflow-hidden rounded-3xl border border-black/10 bg-black/[0.02] transition-colors duration-500 hover:border-black/20 hover:bg-black/[0.04] md:col-span-1"
+                className="group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] transition-colors duration-500 hover:border-white/25 hover:bg-white/[0.05] md:col-span-1"
               >
                 <div
                   ref={(el) => {
@@ -392,17 +392,17 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                   }}
                   className="relative w-full aspect-[16/10]"
                 >
-                  <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,rgba(0,0,0,0.08)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
+                  <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.08)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
                 </div>
                 <div className="flex flex-1 flex-col gap-3 p-6 pt-0 md:p-8 md:pt-0">
                   <div className="flex items-baseline justify-between gap-4">
                     <h3 className="font-(family-name:--font-heading) text-[clamp(2rem,3vw,2.75rem)] leading-[0.95] tracking-tight">{item.title}</h3>
-                    <p className="font-mono text-xs tracking-[0.2em] text-black/40">{String(i + 1).padStart(2, "0")}</p>
+                    <p className="font-mono text-xs tracking-[0.2em] text-white/40">{String(i + 1).padStart(2, "0")}</p>
                   </div>
-                  <p className="max-w-md text-sm text-black/60 md:text-base">{item.description}</p>
+                  <p className="max-w-md text-sm text-white/60 md:text-base">{item.description}</p>
                   <div className="mt-auto flex flex-wrap gap-2 pt-2">
                     {item.tags.map((tag) => (
-                      <p key={tag} className="rounded-full border border-black/15 px-3 py-1 text-xs text-black/70">
+                      <p key={tag} className="rounded-full border border-white/15 px-3 py-1 text-xs text-white/70">
                         {tag}
                       </p>
                     ))}
