@@ -389,7 +389,7 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
   const rulerLabels = useMemo(() => items.map((item) => item.name), [items]);
 
   return (
-    <section ref={sectionRef} className="relative bg-black text-white" style={{ height: `${items.length * 100}svh` }} aria-label={label}>
+    <section ref={sectionRef} className="relative bg-background text-white" style={{ height: `${items.length * 100}svh` }} aria-label={label}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={hostRef} className="absolute inset-0" />
 

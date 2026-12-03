@@ -89,12 +89,12 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
     <div
       aria-modal="true"
       role="dialog"
-      className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 overflow-y-auto bg-black/80 backdrop-blur-md transition-opacity duration-300 animate-in fade-in"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 overflow-y-auto bg-background/80 backdrop-blur-md transition-opacity duration-300 animate-in fade-in"
       onClick={(e) => {
         if (e.target === e.currentTarget) handleClose();
       }}
     >
-      <div className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl border border-white/20 bg-neutral-950 p-6 sm:p-8 md:p-10 text-white shadow-2xl backdrop-blur-2xl transition-all scale-100">
+      <div className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl border border-white/20 bg-card p-6 sm:p-8 md:p-10 text-white shadow-2xl backdrop-blur-2xl transition-all scale-100">
         {/* Close button */}
         <button
           type="button"
@@ -208,13 +208,13 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 name="budget"
                 required
                 defaultValue=""
-                className="w-full rounded-xl border border-white/15 bg-neutral-900 px-4 py-2.5 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
+                className="w-full rounded-xl border border-white/15 bg-card px-4 py-2.5 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
               >
-                <option value="" disabled className="bg-neutral-900 text-white/50">Select budget range</option>
-                <option value="Under $5,000" className="bg-neutral-900 text-white">Under $5,000</option>
-                <option value="$5,000 - $15,000" className="bg-neutral-900 text-white">$5,000 - $15,000</option>
-                <option value="$15,000 - $30,000" className="bg-neutral-900 text-white">$15,000 - $30,000</option>
-                <option value="$30,000+" className="bg-neutral-900 text-white">$30,000+</option>
+                <option value="" disabled className="bg-card text-white/50">Select budget range</option>
+                <option value="Under $5,000" className="bg-card text-white">Under $5,000</option>
+                <option value="$5,000 - $15,000" className="bg-card text-white">$5,000 - $15,000</option>
+                <option value="$15,000 - $30,000" className="bg-card text-white">$15,000 - $30,000</option>
+                <option value="$30,000+" className="bg-card text-white">$30,000+</option>
               </select>
             </div>
           </div>
