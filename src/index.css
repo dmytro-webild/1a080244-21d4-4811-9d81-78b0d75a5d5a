@@ -8,15 +8,15 @@
 }
 
 :root {
-  --primary-cta: #f4f2ee;
-  --primary-cta-text: #020206;
-  --secondary-cta: #f0ece6;
-  --secondary-cta-text: #1a1a1a;
+  --primary-cta: #000000;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #f4f4f6;
+  --secondary-cta-text: #000000;
   --background-accent: #2f7bff;
 
-  --background: #020206;
-  --foreground: #f4f2ee;
-  --card: #0c0c12;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -24,20 +24,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e8e6e3;
-  --muted-foreground: #8d8b88;
+  --muted: #f4f4f6;
+  --muted-foreground: #52525b;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --deep: #1a1a1a;
-  --deep-foreground: #faf8f5;
+  --deep: #ffffff;
+  --deep-foreground: #000000;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: #1f1f27;
-  --input: #dfdddb;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
   --ring: var(--primary-cta);
   --tint-1: #8c8a86;
-  --tint-2: #adaca7;
-  --tint-3: #cecdc9;
+  --tint-2: #52525b;
+  --tint-3: #27272a;
 
   --font-heading: "Instrument Serif", Georgia, Helvetica, Arial, sans-serif;
   --font-body: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -358,8 +358,8 @@ footer[data-section="footer"] > div {
 /* Platinum gradient lettering for the main headings; applied per split line so each line keeps the sheen */
 .text-platinum,
 .text-platinum .highlight-marker-line {
-  background-image: linear-gradient(100deg, #9a9ea5 0%, #f4f4f5 30%, #ffffff 45%, #c9ccd1 62%, #eeeff0 80%, #a3a7ad 100%);
+  background-image: linear-gradient(100deg, #000000 0%, #1a1a1a 30%, #333333 45%, #000000 62%, #1a1a1a 80%, #000000 100%);
   -webkit-background-clip: text;
   background-clip: text;
-  color: transparent;
+  color: #000000;
 }

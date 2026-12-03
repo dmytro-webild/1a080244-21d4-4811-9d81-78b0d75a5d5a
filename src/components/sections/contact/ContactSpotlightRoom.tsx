@@ -94,7 +94,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
       dirty = false;
 
       ctx.globalCompositeOperation = "source-over";
-      ctx.fillStyle = "#000";
+      ctx.fillStyle = "#fff";
       ctx.fillRect(0, 0, width, height);
       if (room.complete && room.naturalWidth > 0) {
         const s = Math.max(width / room.naturalWidth, height / room.naturalHeight);
@@ -133,29 +133,29 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
   }, [roomSrc]);
 
   return (
-    <section ref={sectionRef} className="relative min-h-svh w-full overflow-hidden bg-black text-white py-20 md:py-32" aria-label={label}>
+    <section ref={sectionRef} className="relative min-h-svh w-full overflow-hidden bg-white text-black py-20 md:py-32" aria-label={label}>
       <canvas ref={canvasRef} role="img" aria-label={roomAlt} className="absolute inset-0 size-full" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/80 to-transparent" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/90 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-white/90 to-transparent" />
 
       <div className="relative z-10 mx-auto max-w-4xl px-6">
         <div className="flex flex-col items-center gap-4 text-center mb-12">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-xs font-mono text-white/90 backdrop-blur-md">
+          <div className="inline-flex items-center gap-2 rounded-full border border-black/20 bg-black/5 px-3.5 py-1 text-xs font-mono text-black/90 backdrop-blur-md">
             <Sparkles className="w-3.5 h-3.5 text-accent" /> {label}
           </div>
           <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(2.75rem,6vw,5.5rem)] leading-[0.95] tracking-tight">
             {title}
           </MarkerText>
-          <p className="max-w-xl text-base text-white/70 md:text-lg">{description}</p>
+          <p className="max-w-xl text-base text-black/70 md:text-lg">{description}</p>
         </div>
 
         {/* Contact Lead CTA Box */}
-        <div className="rounded-3xl border border-white/15 bg-black/60 p-8 sm:p-12 backdrop-blur-xl shadow-2xl text-center space-y-8 flex flex-col items-center">
+        <div className="rounded-3xl border border-black/15 bg-white/90 p-8 sm:p-12 backdrop-blur-xl shadow-2xl text-center space-y-8 flex flex-col items-center">
           <div className="space-y-3 max-w-xl">
-            <h3 className="text-xl sm:text-2xl md:text-3xl font-heading font-normal text-white">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-heading font-normal text-black">
               Ready to evolve your business &amp; generate targeted leads?
             </h3>
-            <p className="text-xs sm:text-sm text-white/70 leading-relaxed">
+            <p className="text-xs sm:text-sm text-black/70 leading-relaxed">
               Click below to request a tailored consultation with our strategy team. Tell us about your goals, budget, and timeline.
             </p>
           </div>
@@ -167,14 +167,14 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
             {cta?.text || "Book a Call"} <ArrowRight className="w-5 h-5" />
           </button>
 
-          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs text-white/50 font-mono pt-6 border-t border-white/10 w-full">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs text-black/50 font-mono pt-6 border-t border-black/10 w-full">
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-accent" /> Confidential &amp; secure
             </span>
             <span>•</span>
             <span>24hr response time</span>
             <span>•</span>
-            <a href={`mailto:${email}`} className="hover:text-white transition-colors">
+            <a href={`mailto:${email}`} className="hover:text-black transition-colors">
               Email: {email}
             </a>
           </div>

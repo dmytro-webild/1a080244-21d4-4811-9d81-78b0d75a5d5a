@@ -49,8 +49,8 @@ function makeFloorTexture() {
   const c = size / 2;
 
   const base = ctx.createRadialGradient(c, c, 0, c, c, c);
-  base.addColorStop(0, "#121212");
-  base.addColorStop(1, "#050505");
+  base.addColorStop(0, "#f5f5f7");
+  base.addColorStop(1, "#ffffff");
   ctx.fillStyle = base;
   ctx.fillRect(0, 0, size, size);
 
@@ -241,18 +241,18 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
     const budget = frameBudget();
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.setClearColor(0x000000, 1);
+    renderer.setClearColor(0xffffff, 1);
     host.appendChild(renderer.domElement);
     renderer.domElement.style.cssText = "width:100%;height:100%;display:block";
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.Fog(0x000000, 3, 26);
+    scene.fog = new THREE.Fog(0xffffff, 3, 26);
 
     const camera = new THREE.PerspectiveCamera(62, 1, 0.05, 80);
 
     const shaft = new THREE.Mesh(
       new THREE.CylinderGeometry(RADIUS + 0.05, RADIUS + 0.05, topY - floorY + 4, 48, 1, true),
-      new THREE.MeshBasicMaterial({ color: 0x000000, side: THREE.BackSide, depthTest: false })
+      new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.BackSide, depthTest: false })
     );
     shaft.position.y = (topY + floorY) / 2;
     shaft.renderOrder = 0;
@@ -703,26 +703,26 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   }, [screens, chapters]);
 
   return (
-    <section ref={sectionRef} className="relative bg-black" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
+    <section ref={sectionRef} className="relative bg-white text-black" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
 
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,2,6,0.75)_100%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(255,255,255,0.85)_100%)]" />
 
         <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 px-6 text-center">
           <p className="text-platinum font-(family-name:--font-heading) text-[clamp(1.75rem,3vw,2.5rem)] leading-none tracking-tight">{brand}</p>
-          <div className="h-px w-[min(12rem,50vw)] overflow-hidden bg-white/15">
-            <div ref={loaderBarRef} className="h-full origin-left scale-x-0 bg-white/80" />
+          <div className="h-px w-[min(12rem,50vw)] overflow-hidden bg-black/15">
+            <div ref={loaderBarRef} className="h-full origin-left scale-x-0 bg-black/80" />
           </div>
         </div>
 
-        <div ref={hudRef} className="pointer-events-none invisible absolute inset-x-0 top-0 flex opacity-0 items-start p-6 md:p-8 text-white">
+        <div ref={hudRef} className="pointer-events-none invisible absolute inset-x-0 top-0 flex opacity-0 items-start p-6 md:p-8 text-black">
           <p className="text-sm font-medium tracking-tight">{brand}</p>
         </div>
 
-        <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-white">
-          <MarkerText as="h1" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
-          <p className="max-w-md text-base text-white/70 md:text-lg">{intro.description}</p>
+        <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-black">
+          <MarkerText as="h1" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight">{intro.title}</MarkerText>
+          <p className="max-w-md text-base text-black/70 md:text-lg">{intro.description}</p>
           {intro.cta && (
             <div className="pointer-events-auto mt-2">
               <a
@@ -733,7 +733,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
               </a>
             </div>
           )}
-          <p className="absolute inset-x-0 bottom-10 text-xs uppercase tracking-[0.25em] text-white/50 md:static md:mt-6">{scrollHint}</p>
+          <p className="absolute inset-x-0 bottom-10 text-xs uppercase tracking-[0.25em] text-black/50 md:static md:mt-6">{scrollHint}</p>
         </div>
 
         {chapters.map((chapter, i) => (
@@ -743,7 +743,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
               chapterRefs.current[i] = el;
             }}
             className={
-              "pointer-events-none invisible absolute flex max-w-sm flex-col gap-3 text-white opacity-0 " +
+              "pointer-events-none invisible absolute flex max-w-sm flex-col gap-3 text-black opacity-0 " +
               (chapter.align === "left"
                 ? "bottom-10 left-6 md:bottom-14 md:left-10"
                 : chapter.align === "right"
@@ -751,11 +751,11 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
                   : "inset-0 m-auto h-fit items-center text-center")
             }
           >
-            <p className="text-xs uppercase tracking-[0.2em] text-white/50">{chapter.index}</p>
-            <MarkerText as="h2" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(2rem,3.6vw,3.25rem)] leading-[0.95] tracking-tight [filter:drop-shadow(0_6px_28px_rgba(0,0,0,0.7))]">
+            <p className="text-xs uppercase tracking-[0.2em] text-black/50">{chapter.index}</p>
+            <MarkerText as="h2" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(2rem,3.6vw,3.25rem)] leading-[0.95] tracking-tight">
               {chapter.title}
             </MarkerText>
-            {chapter.description && <p className="text-sm text-white/70 md:text-base">{chapter.description}</p>}
+            {chapter.description && <p className="text-sm text-black/70 md:text-base">{chapter.description}</p>}
             {chapter.cta && (
               <div className="pointer-events-auto mt-2">
                 <a
@@ -770,16 +770,16 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
         ))}
 
         <div ref={hintRef} className="pointer-events-none invisible absolute inset-x-0 bottom-10 flex justify-center opacity-0 md:bottom-14">
-          <p className="relative px-6 py-3 font-mono text-xs uppercase tracking-[0.2em] text-white/80">
-            <span className="absolute left-0 top-0 size-3 border-l border-t border-white/70" />
-            <span className="absolute right-0 top-0 size-3 border-r border-t border-white/70" />
-            <span className="absolute bottom-0 left-0 size-3 border-b border-l border-white/70" />
-            <span className="absolute bottom-0 right-0 size-3 border-b border-r border-white/70" />
+          <p className="relative px-6 py-3 font-mono text-xs uppercase tracking-[0.2em] text-black/80">
+            <span className="absolute left-0 top-0 size-3 border-l border-t border-black/70" />
+            <span className="absolute right-0 top-0 size-3 border-r border-t border-black/70" />
+            <span className="absolute bottom-0 left-0 size-3 border-b border-l border-black/70" />
+            <span className="absolute bottom-0 right-0 size-3 border-b border-r border-black/70" />
             {interactionHint}
           </p>
         </div>
 
-        <div ref={fadeRef} className="pointer-events-none absolute inset-0 bg-black opacity-0" />
+        <div ref={fadeRef} className="pointer-events-none absolute inset-0 bg-white opacity-0" />
       </div>
     </section>
   );
