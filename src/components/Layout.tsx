@@ -104,6 +104,7 @@ export default function Layout() {
               <DigitalClock timeZone="Europe/Paris" label="Paris" />
               <DigitalClock timeZone="America/New_York" label="New York" />
               <DigitalClock timeZone="Asia/Tokyo" label="Tokyo" />
+              <DigitalClock timeZone="Australia/Melbourne" label="Melbourne, AU" />
             </div>
           </div>
 
