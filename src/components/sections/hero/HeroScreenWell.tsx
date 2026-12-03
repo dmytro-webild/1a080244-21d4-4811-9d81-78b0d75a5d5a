@@ -74,22 +74,22 @@ function makeFloorTexture() {
 }
 
 function makeLogoGeometry(count: number, width: number) {
-  const size = 512;
+  const size = 1024;
   const draw = (ctx: CanvasRenderingContext2D) => {
     ctx.fillStyle = "#000";
     ctx.fillRect(0, 0, size, size);
-    ctx.strokeStyle = "#fff";
-    ctx.fillStyle = "#fff";
 
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
 
-    // Clean, bold 3D particle wordmark for evlo
-    ctx.font = "900 144px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif";
-    ctx.lineWidth = 18;
-    ctx.lineJoin = "round";
-    ctx.strokeText("evlo", 256, 256);
-    ctx.fillText("evlo", 256, 256);
+    // Clean, high-clarity bold 3D particle wordmark for evlo
+    ctx.font = "900 280px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif";
+    if ("letterSpacing" in ctx) {
+      (ctx as unknown as { letterSpacing: string }).letterSpacing = "18px";
+    }
+
+    ctx.fillStyle = "#fff";
+    ctx.fillText("evlo", size / 2, size / 2);
   };
 
   const canvas = document.createElement("canvas");
@@ -97,27 +97,51 @@ function makeLogoGeometry(count: number, width: number) {
   const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
   draw(ctx);
   const mask = ctx.getImageData(0, 0, size, size).data;
-  ctx.filter = "blur(18px)";
+  ctx.filter = "blur(20px)";
   draw(ctx);
   ctx.filter = "none";
   const height = ctx.getImageData(0, 0, size, size).data;
 
   const filled: number[] = [];
-  for (let i = 0; i < size * size; i++) if (mask[i * 4] > 128) filled.push(i);
+  const edges: number[] = [];
+
+  for (let y = 1; y < size - 1; y++) {
+    for (let x = 1; x < size - 1; x++) {
+      const idx = y * size + x;
+      if (mask[idx * 4] > 128) {
+        filled.push(idx);
+        if (
+          mask[(idx - 1) * 4] <= 128 ||
+          mask[(idx + 1) * 4] <= 128 ||
+          mask[(idx - size) * 4] <= 128 ||
+          mask[(idx + size) * 4] <= 128
+        ) {
+          edges.push(idx);
+        }
+      }
+    }
+  }
 
   const positions = new Float32Array(count * 3);
   const scatter = new Float32Array(count * 3);
   const randoms = new Float32Array(count);
   const scale = width / size;
+
+  const edgeCount = Math.floor(count * 0.35);
+
   for (let i = 0; i < count; i++) {
-    const px = filled[Math.floor(Math.random() * filled.length)];
+    const isEdge = i < edgeCount && edges.length > 0;
+    const pool = isEdge ? edges : filled;
+    const px = pool[Math.floor(Math.random() * pool.length)];
     const x = (px % size) + Math.random() - 0.5;
     const y = Math.floor(px / size) + Math.random() - 0.5;
     const h = height[px * 4] / 255;
-    const depth = (Math.random() * 2 - 1) * Math.sqrt(h) * width * 0.09;
+    const depth = (Math.random() * 2 - 1) * (isEdge ? 0.2 : 1.0) * Math.sqrt(h) * width * 0.035;
+
     positions[i * 3] = (x - size / 2) * scale;
     positions[i * 3 + 1] = (size / 2 - y) * scale;
     positions[i * 3 + 2] = depth;
+
     const a = Math.random() * Math.PI * 2;
     const r = Math.sqrt(Math.random()) * RADIUS * 0.85;
     scatter[i * 3] = Math.cos(a) * r;
@@ -236,7 +260,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
     scene.add(floor);
 
     const logoY = floorY + 1.6;
-    const logoGeometry = makeLogoGeometry(isMobile ? 10000 : 18000, RADIUS * 0.95);
+    const logoGeometry = makeLogoGeometry(isMobile ? 14000 : 24000, RADIUS * 1.05);
     const logoHome = (logoGeometry.attributes.position.array as Float32Array).slice();
     const logoCloud = new BeadCloud(
       logoHome,
@@ -254,12 +278,12 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       vertexShader: BEAD_VERTEX,
       fragmentShader: BEAD_FRAGMENT,
       uniforms: {
-        uSize: { value: 0.055 },
+        uSize: { value: isMobile ? 0.075 : 0.068 },
         uScale: { value: 1 },
         uForm: { value: 0 },
-        uDepthTone: { value: 0.6 },
+        uDepthTone: { value: 0.25 },
         uTime: { value: 0 },
-        uDrift: { value: 0.02 },
+        uDrift: { value: 0.018 },
         uAlpha: { value: 0 },
       },
       transparent: true,
@@ -564,13 +588,14 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       const u = logoMaterial.uniforms;
       const form = easeInOut(range(p, 0.42, 0.74));
       u.uForm.value = form;
+      u.uDrift.value = THREE.MathUtils.lerp(0.018, 0.003, form);
       logoYaw.rotation.y = -roll;
       if (!spin.dragging) {
         spin.x += spin.vx;
         spin.y += spin.vy;
         spin.vx *= 0.94;
         spin.vy *= 0.94;
-        spin.x += (Math.sin(now / 2600) * 0.25 - spin.x) * (1 - Math.exp(-dt * 1.2));
+        spin.x += (Math.sin(now / 2600) * 0.1 - spin.x) * (1 - Math.exp(-dt * 1.2));
         spin.y += (0 - spin.y) * (1 - Math.exp(-dt * 1.2));
       }
       logoSpin.rotation.set(spin.y, spin.x, 0);
