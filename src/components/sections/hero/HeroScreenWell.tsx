@@ -81,72 +81,15 @@ function makeLogoGeometry(count: number, width: number) {
     ctx.strokeStyle = "#fff";
     ctx.fillStyle = "#fff";
 
-    // --- EVLO DIGITAL EMBLEM (x: 256, y: 175) ---
-    ctx.lineWidth = 22;
-    ctx.lineCap = "round";
-    ctx.lineJoin = "miter";
-
-    // Dynamic 'E' and 'D' interconnected geometric curves
-    ctx.beginPath();
-    ctx.moveTo(170, 105);
-    ctx.lineTo(290, 105);
-    ctx.bezierCurveTo(365, 105, 365, 185, 305, 195);
-    ctx.stroke();
-
-    ctx.beginPath();
-    ctx.moveTo(170, 285);
-    ctx.lineTo(290, 285);
-    ctx.bezierCurveTo(365, 285, 365, 205, 305, 195);
-    ctx.stroke();
-
-    // Left spine bar of E
-    ctx.beginPath();
-    ctx.moveTo(170, 85);
-    ctx.lineTo(170, 305);
-    ctx.stroke();
-
-    // Middle evolution chevron arm
-    ctx.beginPath();
-    ctx.moveTo(170, 195);
-    ctx.lineTo(260, 195);
-    ctx.lineTo(285, 195);
-    ctx.stroke();
-
-    // Center Diamond Spark Core
-    ctx.beginPath();
-    ctx.moveTo(256, 170);
-    ctx.lineTo(276, 195);
-    ctx.lineTo(256, 220);
-    ctx.lineTo(236, 195);
-    ctx.closePath();
-    ctx.fill();
-
-    // Satellite Expansion Nodes
-    const nodes = [
-      { x: 130, y: 195, r: 10 },
-      { x: 256, y: 55, r: 8 },
-      { x: 382, y: 195, r: 10 },
-      { x: 256, y: 335, r: 8 },
-    ];
-    nodes.forEach((n) => {
-      ctx.beginPath();
-      ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-      ctx.fill();
-    });
-
-    // --- BRAND TYPOGRAPHY ---
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
 
-    ctx.font = "900 68px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
-    ctx.lineWidth = 10;
-    ctx.strokeText("EVLO", 256, 395);
-    ctx.fillText("EVLO", 256, 395);
-
-    ctx.font = "700 24px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
-    ctx.lineWidth = 4;
-    ctx.strokeText("D I G I T A L", 256, 448);
-    ctx.fillText("D I G I T A L", 256, 448);
+    // Clean, bold 3D particle wordmark for Evlo
+    ctx.font = "900 144px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif";
+    ctx.lineWidth = 18;
+    ctx.lineJoin = "round";
+    ctx.strokeText("Evlo", 256, 256);
+    ctx.fillText("Evlo", 256, 256);
   };
 
   const canvas = document.createElement("canvas");
