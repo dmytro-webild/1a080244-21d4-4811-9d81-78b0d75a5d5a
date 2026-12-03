@@ -34,7 +34,8 @@ export default function HomePage() {
           ]}
           intro={{
             title: "Evlo Digital",
-            description: "The catalyst for professional growth. We evolve your online presence into a high-converting growth engine that captures targeted leads and scales revenue."
+            description: "The catalyst for professional growth. We evolve your online presence into a high-converting growth engine that captures targeted leads and scales revenue.",
+            cta: { text: "Contact Us", href: "#contact" }
           }}
           chapters={[
             {
@@ -59,7 +60,8 @@ export default function HomePage() {
               description: "Your digital evolution starts here.",
               from: 0.58,
               to: 0.72,
-              align: "left"
+              align: "left",
+              cta: { text: "Contact Us", href: "#contact" }
             }
           ]}
           length={7}

@@ -1,17 +1,26 @@
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
+import { ArrowUpRight } from "lucide-react";
 import { FilmWaves, waveGlsl } from "@/components/kit/filmWaves";
 import { BEAD_FRAGMENT, BEAD_VERTEX, BeadCloud, StirField } from "@/components/kit/beadCloud";
 import MarkerText from "@/components/kit/MarkerText";
 import { cueMarkers } from "@/components/kit/cueMarkers";
 import { frameBudget } from "@/components/kit/frameBudget";
 
-type Chapter = { index: string; title: string; description?: string; from: number; to: number; align: "left" | "right" | "center" };
+type Chapter = {
+  index: string;
+  title: string;
+  description?: string;
+  from: number;
+  to: number;
+  align: "left" | "right" | "center";
+  cta?: { text: string; href: string };
+};
 
 type HeroScreenWellProps = {
   brand: string;
   screens: string[];
-  intro: { title: string; description: string };
+  intro: { title: string; description: string; cta?: { text: string; href: string } };
   chapters: Chapter[];
   length?: number;
   scrollHint?: string;
@@ -714,6 +723,16 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
         <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-white">
           <MarkerText as="h1" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
           <p className="max-w-md text-base text-white/70 md:text-lg">{intro.description}</p>
+          {intro.cta && (
+            <div className="pointer-events-auto mt-2">
+              <a
+                href={intro.cta.href}
+                className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3.5 text-sm font-medium text-white shadow-lg shadow-accent/30 transition-all duration-300 hover:bg-accent/90 hover:scale-105 active:scale-95"
+              >
+                {intro.cta.text} <ArrowUpRight className="w-4 h-4" />
+              </a>
+            </div>
+          )}
           <p className="absolute inset-x-0 bottom-10 text-xs uppercase tracking-[0.25em] text-white/50 md:static md:mt-6">{scrollHint}</p>
         </div>
 
@@ -737,6 +756,16 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
               {chapter.title}
             </MarkerText>
             {chapter.description && <p className="text-sm text-white/70 md:text-base">{chapter.description}</p>}
+            {chapter.cta && (
+              <div className="pointer-events-auto mt-2">
+                <a
+                  href={chapter.cta.href}
+                  className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-xs font-medium text-white shadow-lg shadow-accent/30 transition-all duration-300 hover:bg-accent/90 hover:scale-105 active:scale-95"
+                >
+                  {chapter.cta.text} <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            )}
           </div>
         ))}
 
