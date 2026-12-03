@@ -1,6 +1,5 @@
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
 import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
-import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
 import WavyMarquee from "@/components/showcase/WavyMarquee";
 import ThrowableTagPile from "@/components/animation/ThrowableTagPile";
@@ -130,40 +129,6 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 04 SELECTED WORK CURVED REEL */}
-      <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
-        <ProjectsCurvedReel
-          label="Selected Client Evolutions"
-          linkText="View Case Study"
-          items={[
-            {
-              name: "Vauclair",
-              category: "Luxury Horology · +280% Lead Pipeline",
-              year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
-              href: "#contact"
-            },
-            {
-              name: "Showroom 911",
-              category: "Automotive Retail · +190% Revenue Surge",
-              year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
-              href: "#contact"
-            },
-            {
-              name: "Breathe Landscaping",
-              category: "breathelandscaping.com",
-              year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MotqLQwIXrlJGwQ0sytZaXyPYK/uploaded-1796040015015-g69b6cro.png",
-              animateScroll: true,
-              href: "https://breathelandscaping.com"
-            }
-          ]}
-        />
-      </div>
-
       {/* 05 INTERACTIVE PHYSICS PLAYGROUND */}
       <div id="playground" data-webild-section="ThrowableTagPile" data-webild-section-id="ThrowableTagPile-1" data-section="interactive" className="py-24 md:py-36 bg-card/30 border-y border-border/60">
         <div className="mx-auto w-[var(--container)] space-y-12">
@@ -234,8 +199,7 @@ export default function HomePage() {
               stat: { value: 4.8, suffix: "x" }
             }
           ]}
-          primaryButton={{ text: "Explore Client Evolutions", href: "#work" }}
-          secondaryButton={{ text: "Evolve My Brand", href: "#contact" }}
+          primaryButton={{ text: "Evolve My Brand", href: "#contact" }}
         />
       </div>
 
