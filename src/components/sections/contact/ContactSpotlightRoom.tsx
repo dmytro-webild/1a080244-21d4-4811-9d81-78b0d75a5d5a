@@ -133,10 +133,10 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
   }, [roomSrc]);
 
   return (
-    <section ref={sectionRef} className="relative min-h-svh w-full overflow-hidden bg-background text-white py-20 md:py-32" aria-label={label}>
+    <section ref={sectionRef} className="relative min-h-svh w-full overflow-hidden bg-black text-white py-20 md:py-32" aria-label={label}>
       <canvas ref={canvasRef} role="img" aria-label={roomAlt} className="absolute inset-0 size-full" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-background/80 to-transparent" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-background/80 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/80 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent" />
 
       <div className="relative z-10 mx-auto max-w-4xl px-6">
         <div className="flex flex-col items-center gap-4 text-center mb-12">
@@ -150,7 +150,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
         </div>
 
         {/* Contact Lead CTA Box */}
-        <div className="rounded-3xl border border-white/15 bg-card/80 p-8 sm:p-12 backdrop-blur-xl shadow-2xl text-center space-y-8 flex flex-col items-center">
+        <div className="rounded-3xl border border-white/15 bg-black/60 p-8 sm:p-12 backdrop-blur-xl shadow-2xl text-center space-y-8 flex flex-col items-center">
           <div className="space-y-3 max-w-xl">
             <h3 className="text-xl sm:text-2xl md:text-3xl font-heading font-normal text-white">
               Ready to evolve your business &amp; generate targeted leads?

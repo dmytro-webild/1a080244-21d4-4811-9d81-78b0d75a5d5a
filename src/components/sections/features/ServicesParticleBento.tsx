@@ -363,7 +363,7 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
   }, [items]);
 
   return (
-    <section aria-label={label} className="relative bg-background px-6 py-28 text-white md:px-12 md:py-40">
+    <section aria-label={label} className="relative bg-black px-6 py-28 text-white md:px-12 md:py-40">
       <div className="mx-auto flex max-w-6xl flex-col gap-14 md:gap-20">
         <div className="flex flex-col gap-6 md:max-w-3xl">
           <p className="text-xs uppercase tracking-[0.25em] text-white/50">{label}</p>
