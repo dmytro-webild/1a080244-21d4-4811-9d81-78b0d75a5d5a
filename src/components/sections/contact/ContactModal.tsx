@@ -111,7 +111,7 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
             <Sparkles className="w-3.5 h-3.5 text-accent" /> Start Your Evolution
           </div>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-normal tracking-tight text-white">
-            Evolve My Brand
+            Book a Call
           </h2>
           <p className="text-xs sm:text-sm text-white/70 leading-relaxed">
             Provide your details below to schedule your brand evolution consultation. We reply within 24 hours.
@@ -271,7 +271,7 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
                 </>
               ) : (
                 <>
-                  Evolve My Brand <ArrowRight className="w-4 h-4" />
+                  Book a Call <ArrowRight className="w-4 h-4" />
                 </>
               )}
             </button>
