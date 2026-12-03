@@ -138,10 +138,15 @@ function makeLogoGeometry(count: number, width: number) {
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
 
-    ctx.font = "900 82px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
-    ctx.lineWidth = 12;
-    ctx.strokeText("EVLO", 256, 415);
-    ctx.fillText("EVLO", 256, 415);
+    ctx.font = "900 68px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+    ctx.lineWidth = 10;
+    ctx.strokeText("EVLO", 256, 395);
+    ctx.fillText("EVLO", 256, 395);
+
+    ctx.font = "700 24px system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+    ctx.lineWidth = 4;
+    ctx.strokeText("D I G I T A L", 256, 448);
+    ctx.fillText("D I G I T A L", 256, 448);
   };
 
   const canvas = document.createElement("canvas");

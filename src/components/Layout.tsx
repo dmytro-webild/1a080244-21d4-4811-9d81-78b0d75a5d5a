@@ -48,7 +48,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground selection:bg-accent selection:text-white">
       <header data-webild-section="Header">
         <NavbarGlidePill
-          brand="Evlo"
+          brand="Evlo Digital"
           navItems={[
             { name: "Services", href: "#services" },
             { name: "Growth Stack", href: "#playground" },

@@ -14,7 +14,7 @@ export default function HomePage() {
       {/* 01 HERO SECTION */}
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Evlo"
+          brand="Evlo Digital"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -33,7 +33,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Evlo",
+            title: "Evlo Digital",
             description: "The catalyst for professional growth. We evolve your online presence into a high-converting growth engine that captures targeted leads and scales revenue."
           }}
           chapters={[
