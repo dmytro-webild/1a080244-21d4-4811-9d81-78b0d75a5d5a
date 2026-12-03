@@ -326,7 +326,7 @@ export default function HomePage() {
           description="Let's discuss how Evlo Digital can elevate your online presence, generate targeted leads, and drive revenue growth. We reply within 24 hours."
           email="hello@evlo.co"
           cta={{
-            text: "Evolve Your Brand",
+            text: "Book a Call",
             href: "mailto:hello@evlo.co"
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"

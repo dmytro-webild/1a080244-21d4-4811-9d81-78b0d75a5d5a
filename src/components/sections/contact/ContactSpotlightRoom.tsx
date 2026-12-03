@@ -17,7 +17,7 @@ const SPOT_STOPS = [0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1];
 const SPOT_FOLLOW = 0.16;
 const spotFactor = (t: number) => SPOT_FLOOR + (1 - SPOT_FLOOR) * Math.pow(1 - Math.min(1, t), 4);
 
-const ContactSpotlightRoom = ({ label, title, description, email, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
+const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -164,7 +164,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, roomSrc, roomA
             onClick={() => window.dispatchEvent(new CustomEvent("open-contact-modal"))}
             className="rounded-full bg-primary px-8 sm:px-10 py-4 text-sm sm:text-base font-medium text-primary-foreground transition-all duration-300 hover:scale-[1.03] hover:bg-primary/90 flex items-center justify-center gap-3 cursor-pointer shadow-xl shadow-accent/20"
           >
-            Evolve My Brand <ArrowRight className="w-5 h-5" />
+            {cta?.text || "Book a Call"} <ArrowRight className="w-5 h-5" />
           </button>
 
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs text-white/50 font-mono pt-6 border-t border-white/10 w-full">
