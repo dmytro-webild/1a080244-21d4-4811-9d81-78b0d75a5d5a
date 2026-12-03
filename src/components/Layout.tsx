@@ -51,7 +51,6 @@ export default function Layout() {
           brand="Evlo Digital"
           navItems={[
             { name: "Services", href: "#services" },
-            { name: "Work", href: "#work" },
             { name: "Growth Stack", href: "#playground" },
             { name: "Impact", href: "#impact" },
             { name: "Methodology", href: "#process" },
@@ -121,7 +120,6 @@ export default function Layout() {
               <h4 className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">Navigation</h4>
               <ul className="space-y-2.5 text-sm">
                 <li><a href="#services" className="hover:text-accent transition-colors">Services</a></li>
-                <li><a href="#work" className="hover:text-accent transition-colors">Selected Work</a></li>
                 <li><a href="#playground" className="hover:text-accent transition-colors">Growth Stack</a></li>
                 <li><a href="#impact" className="hover:text-accent transition-colors">Client Impact</a></li>
                 <li><a href="#process" className="hover:text-accent transition-colors">Methodology</a></li>
