@@ -54,7 +54,6 @@ export default function Layout() {
             { name: "Growth Stack", href: "#playground" },
             { name: "Impact", href: "#impact" },
             { name: "Methodology", href: "#process" },
-            { name: "Pricing", href: "#pricing" },
             { name: "Contact", href: "#contact" },
           ]}
           primaryButton={{ text: "Evolve My Brand", href: "#contact" }}
@@ -124,7 +123,6 @@ export default function Layout() {
                 <li><a href="#playground" className="hover:text-accent transition-colors">Growth Stack</a></li>
                 <li><a href="#impact" className="hover:text-accent transition-colors">Client Impact</a></li>
                 <li><a href="#process" className="hover:text-accent transition-colors">Methodology</a></li>
-                <li><a href="#pricing" className="hover:text-accent transition-colors">Pricing &amp; Plans</a></li>
               </ul>
             </div>
 

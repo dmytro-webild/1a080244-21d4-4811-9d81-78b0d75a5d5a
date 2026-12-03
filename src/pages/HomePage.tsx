@@ -4,7 +4,6 @@ import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlight
 import WavyMarquee from "@/components/showcase/WavyMarquee";
 import ThrowableTagPile from "@/components/animation/ThrowableTagPile";
 import FeaturesStatCards from "@/components/sections/features/FeaturesStatCards";
-import PricingFlipTickets from "@/components/sections/pricing/PricingFlipTickets";
 import AppearOnScroll from "@/components/animation/AppearOnScroll";
 import { TrendingUp, Zap, Sparkles, Award, Compass, Layers, Cpu, Rocket } from "lucide-react";
 
@@ -264,58 +263,6 @@ export default function HomePage() {
             ))}
           </div>
         </div>
-      </div>
-
-      {/* 08 PRICING FLIP TICKETS */}
-      <div id="pricing" data-webild-section="PricingFlipTickets" data-webild-section-id="PricingFlipTickets-1" data-section="pricing" className="py-24 md:py-36 bg-card/20 border-t border-border/50">
-        <PricingFlipTickets
-          label="Strategic Investment"
-          items={[
-            {
-              title: "Evolving Digital Presence",
-              description: "Creation of a unique and professional website designed to attract traffic and act as a commanding showcase of your work.",
-              note: "Essential Foundation",
-              features: [
-                "Creation of a unique & professional custom website",
-                "High-converting showcase for quality of work & assets",
-                "Full mobile, tablet & desktop responsive optimization",
-                "Search engine friendly architecture & speed optimization"
-              ],
-              cta: { text: "Evolve My Brand", href: "#contact" }
-            },
-            {
-              title: "3D Animation Website Build",
-              description: "State-of-the-art website development featuring high-performance 3D animation engineered to stand out.",
-              note: "Most Popular",
-              featured: true,
-              features: [
-                "Includes everything in Evolving Digital Presence",
-                "State-of-the-art 3D website design & development",
-                "Custom interactive 3D graphics & scene motion",
-                "Smooth scroll-driven animations & visual storytelling",
-                "High-performance WebGL & GPU-accelerated motion",
-                "Commanding brand positioning engineered to stand out"
-              ],
-              cta: { text: "Evolve My Brand", href: "#contact" }
-            },
-            {
-              title: "Revenue Accelerator",
-              description: "Targeted lead generation through high-converting web development, Meta ads, Google ads, and SEO engineered to drive revenue.",
-              note: "Maximum Impact",
-              features: [
-                "Includes full 3D Animation Website Build",
-                "Meta Ads & Google Ads campaign design & setup",
-                "Targeted lead generation & multi-channel funnel architecture",
-                "Advanced Search Engine Optimization (SEO) strategy",
-                "Conversion Rate Optimization (CRO) & telemetry tracking",
-                "Automated lead capture & CRM workflow integration",
-                "Dedicated revenue analytics & growth reporting dashboard",
-                "Continuous strategy, performance tweaks & priority support"
-              ],
-              cta: { text: "Evolve My Brand", href: "#contact" }
-            }
-          ]}
-        />
       </div>
 
       {/* 09 CONTACT SPOTLIGHT ROOM */}
