@@ -543,13 +543,13 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       lastDrawn = now;
 
       const target = progressFromScroll();
-      shown += (target - shown) * (reduceMotion ? 1 : 1 - Math.exp(-dt * 16));
+      shown += (target - shown) * (reduceMotion ? 1 : 1 - Math.exp(-dt * 6.5));
       const p = shown;
 
       const scrollY = window.scrollY;
       const rawV = (scrollY - lastScroll) / Math.max(dt, 0.001) / window.innerHeight;
       lastScroll = scrollY;
-      velocity += (rawV - velocity) * (1 - Math.exp(-dt * 6));
+      velocity += (rawV - velocity) * (1 - Math.exp(-dt * 3.5));
       const drumSpeed = 0.04 + velocity * 0.55;
       const ready = videos.length ? videos.filter((v) => v.readyState >= 2).length / videos.length : 1;
       if (introStart === Infinity && (now - mountedAt > LOAD_CAP || ready === 1)) introStart = now + 100;
@@ -644,12 +644,12 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
         introCued = true;
         cueMarkers(introRef.current, "play");
       }
-      setOpacity(introRef.current, Math.min(introIn, 1 - range(p, 0.03, 0.1)), (1 - introIn) * 16 - range(p, 0, 0.1) * 40);
+      setOpacity(introRef.current, Math.min(introIn, 1 - smooth01(range(p, 0.02, 0.10))), (1 - introIn) * 16 - range(p, 0, 0.1) * 20);
       chapters.forEach((chapter, i) => {
-        const fadeIn = range(p, chapter.from, chapter.from + 0.04);
-        const fadeOut = 1 - range(p, chapter.to - 0.04, chapter.to);
+        const fadeIn = smooth01(range(p, chapter.from, chapter.from + 0.08));
+        const fadeOut = 1 - smooth01(range(p, chapter.to - 0.08, chapter.to));
         const o = Math.min(fadeIn, fadeOut);
-        setOpacity(chapterRefs.current[i], o, (1 - fadeIn) * 24 - (1 - fadeOut) * 24);
+        setOpacity(chapterRefs.current[i], o, (1 - fadeIn) * 18 - (1 - fadeOut) * 18);
         const showing = o > 0.01;
         if (showing !== chapterShown[i]) {
           chapterShown[i] = showing;
@@ -705,11 +705,11 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   return (
     <section ref={sectionRef} className="relative bg-black snap-start" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
       {/* Scroll Snap Checkpoints for Hero Content Chapters */}
-      <div className="absolute top-0 left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
-      <div className="absolute top-[15.55%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
-      <div className="absolute top-[31.11%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
-      <div className="absolute top-[46.66%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
-      <div className="absolute top-[60.66%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
+      <div className="absolute top-0 left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
+      <div className="absolute top-[20%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
+      <div className="absolute top-[40%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
+      <div className="absolute top-[60%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
+      <div className="absolute top-[80%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
 
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
