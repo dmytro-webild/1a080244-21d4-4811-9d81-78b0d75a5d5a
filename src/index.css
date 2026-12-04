@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -7,16 +7,17 @@
   --breakpoint-lg: 55rem;
 }
 
+/* webild:theme-ai */
 :root {
-  --primary-cta: #f4f2ee;
-  --primary-cta-text: #020206;
-  --secondary-cta: #f0ece6;
-  --secondary-cta-text: #1a1a1a;
-  --background-accent: #2f7bff;
+  --primary-cta: #2a2928;
+  --primary-cta-text: #f5f4ef;
+  --secondary-cta: #ecebea;
+  --secondary-cta-text: #2a2928;
+  --background-accent: #ffffff;
 
-  --background: #020206;
-  --foreground: #f4f2ee;
-  --card: #0c0c12;
+  --background: #f5f4ef;
+  --foreground: #2a2928;
+  --card: #dad6cd;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -24,23 +25,23 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e8e6e3;
-  --muted-foreground: #8d8b88;
+  --muted: #31302f;
+  --muted-foreground: #999795;
   --accent: var(--background-accent);
-  --accent-foreground: #ffffff;
-  --deep: #1a1a1a;
-  --deep-foreground: #faf8f5;
+  --accent-foreground: #232221;
+  --deep: #d4d3ce;
+  --deep-foreground: #262625;
   --destructive: #ef4444;
-  --destructive-foreground: #ffffff;
-  --border: #1f1f27;
-  --input: #dfdddb;
+  --destructive-foreground: #1b1b1b;
+  --border: #cdcdc8;
+  --input: #373534;
   --ring: var(--primary-cta);
-  --tint-1: #8c8a86;
-  --tint-2: #adaca7;
-  --tint-3: #cecdc9;
+  --tint-1: #706e6c;
+  --tint-2: #575654;
+  --tint-3: #41403e;
 
-  --font-heading: "Instrument Serif", Georgia, Helvetica, Arial, sans-serif;
-  --font-body: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Public Sans", Georgia, Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 400;
   --heading-tracking: -0.01em;
@@ -307,16 +308,16 @@ footer[data-section="footer"] > div {
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: color-mix(in srgb, var(--deep-foreground) 8%, var(--deep));
+  --card: #dad6cd;
   --card-foreground: var(--deep-foreground);
   --primary: var(--deep-foreground);
   --primary-foreground: var(--deep);
   --secondary: color-mix(in srgb, var(--deep-foreground) 10%, var(--deep));
   --secondary-foreground: var(--deep-foreground);
-  --muted: color-mix(in srgb, var(--deep-foreground) 8%, var(--deep));
-  --muted-foreground: color-mix(in srgb, var(--deep-foreground) 62%, var(--deep));
-  --border: color-mix(in srgb, var(--deep-foreground) 16%, var(--deep));
-  --input: color-mix(in srgb, var(--deep-foreground) 30%, var(--deep));
+  --muted: #31302f;
+  --muted-foreground: #999795;
+  --border: #cdcdc8;
+  --input: #373534;
   --ring: var(--deep-foreground);
   background-color: var(--background);
   color: var(--foreground);
