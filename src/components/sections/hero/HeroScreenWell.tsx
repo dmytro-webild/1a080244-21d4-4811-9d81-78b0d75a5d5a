@@ -543,7 +543,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       lastDrawn = now;
 
       const target = progressFromScroll();
-      shown += (target - shown) * (reduceMotion ? 1 : 1 - Math.exp(-dt * 48));
+      shown += (target - shown) * (reduceMotion ? 1 : 1 - Math.exp(-dt * 24));
       const p = shown;
 
       const scrollY = window.scrollY;
@@ -577,9 +577,9 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       pointer.x += (pointer.tx - pointer.x) * (1 - Math.exp(-dt * 3));
       pointer.y += (pointer.ty - pointer.y) * (1 - Math.exp(-dt * 3));
 
-      const diveT = range(p, 0.02, 0.72);
+      const diveT = range(p, 0.02, 0.74);
       const dive = diveT * 0.7 + easeInOut(diveT) * 0.3;
-      const plunge = Math.pow(range(p, 0.72, 0.85), 2);
+      const plunge = Math.pow(range(p, 0.74, 0.94), 2);
       const camY = THREE.MathUtils.lerp(topY + 3.2, floorY + 8.5, dive) - plunge * 5.6;
       camera.position.set(pointer.x * 0.35, camY, pointer.y * 0.35);
       const roll = dive * 0.9 + plunge * 0.6 + velocity * 0.08;
@@ -595,7 +595,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       }
 
       const u = logoMaterial.uniforms;
-      const form = easeInOut(range(p, 0.38, 0.62));
+      const form = easeInOut(range(p, 0.45, 0.70));
       u.uForm.value = form;
       u.uDrift.value = THREE.MathUtils.lerp(0.018, 0.003, form);
       logoYaw.rotation.y = -roll;
@@ -624,7 +624,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       const logoDist = camera.position.distanceTo(logoCenter);
       const viewH = 2 * logoDist * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
       u.uTime.value = now / 1000;
-      u.uAlpha.value = smooth01(range(p, 0.25, 0.40));
+      u.uAlpha.value = smooth01(range(p, 0.30, 0.46));
       logo.visible = u.uAlpha.value > 0.001;
       if (logo.visible && logoCloud.step(dt, now, logoField, logo, camera, { x: viewH * camera.aspect, y: viewH }, form)) {
         logoPositions.needsUpdate = true;
@@ -656,10 +656,10 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
           cueMarkers(chapterRefs.current[i], showing ? "play" : "reset");
         }
       });
-      const hintIn = Math.min(range(p, 0.52, 0.60), 1 - range(p, 0.70, 0.76));
+      const hintIn = Math.min(range(p, 0.60, 0.68), 1 - range(p, 0.74, 0.80));
       setOpacity(hintRef.current, hintIn);
 
-      const fade = range(p, 0.72, 0.85);
+      const fade = range(p, 0.74, 0.94);
       setOpacity(hudRef.current, Math.min(introIn, 1 - fade));
       const fadeValue = fade.toFixed(3);
       if (fadeRef.current && fadeRef.current.style.opacity !== fadeValue) fadeRef.current.style.opacity = fadeValue;
