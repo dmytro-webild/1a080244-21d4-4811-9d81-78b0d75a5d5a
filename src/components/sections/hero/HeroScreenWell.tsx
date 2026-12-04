@@ -543,7 +543,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       lastDrawn = now;
 
       const target = progressFromScroll();
-      shown += (target - shown) * (reduceMotion ? 1 : 1 - Math.exp(-dt * 24));
+      shown += (target - shown) * (reduceMotion ? 1 : 1 - Math.exp(-dt * 16));
       const p = shown;
 
       const scrollY = window.scrollY;
@@ -705,11 +705,11 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   return (
     <section ref={sectionRef} className="relative bg-black snap-start" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
       {/* Scroll Snap Checkpoints for Hero Content Chapters */}
-      <div className="absolute top-0 left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
-      <div className="absolute top-[15.55%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
-      <div className="absolute top-[31.11%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
-      <div className="absolute top-[46.66%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
-      <div className="absolute top-[60.66%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
+      <div className="absolute top-0 left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
+      <div className="absolute top-[15.55%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
+      <div className="absolute top-[31.11%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
+      <div className="absolute top-[46.66%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
+      <div className="absolute top-[60.66%] left-0 w-full h-px pointer-events-none snap-start" aria-hidden="true" />
 
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
