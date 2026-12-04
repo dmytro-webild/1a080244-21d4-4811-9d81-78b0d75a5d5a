@@ -41,24 +41,24 @@ export default function HomePage() {
               index: "01",
               title: "Evolution isn't subtle. Your brand shouldn't be either.",
               description: "We rebuild your digital presence to dominate your market, engage decision makers, and convert traffic into qualified leads.",
-              from: 0.12,
-              to: 0.28,
+              from: 0.10,
+              to: 0.30,
               align: "left"
             },
             {
               index: "02",
               title: "Targeted lead generation built into every pixel.",
               description: "Bespoke digital experiences engineered to attract high-value clients, accelerate revenue, and outshine your competitors.",
-              from: 0.32,
-              to: 0.48,
+              from: 0.30,
+              to: 0.50,
               align: "right"
             },
             {
               index: "03",
               title: "Ready to accelerate your revenue growth?",
               description: "Your digital evolution starts here.",
-              from: 0.52,
-              to: 0.68,
+              from: 0.50,
+              to: 0.70,
               align: "left",
               cta: { text: "Contact Us", href: "#contact" }
             }

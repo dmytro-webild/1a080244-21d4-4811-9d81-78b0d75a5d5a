@@ -656,10 +656,10 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
           cueMarkers(chapterRefs.current[i], showing ? "play" : "reset");
         }
       });
-      const hintIn = Math.min(range(p, 0.60, 0.68), 1 - range(p, 0.74, 0.80));
+      const hintIn = Math.min(range(p, 0.66, 0.72), 1 - range(p, 0.82, 0.88));
       setOpacity(hintRef.current, hintIn);
 
-      const fade = range(p, 0.74, 0.94);
+      const fade = range(p, 0.84, 0.98);
       setOpacity(hudRef.current, Math.min(introIn, 1 - fade));
       const fadeValue = fade.toFixed(3);
       if (fadeRef.current && fadeRef.current.style.opacity !== fadeValue) fadeRef.current.style.opacity = fadeValue;
@@ -703,7 +703,14 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   }, [screens, chapters]);
 
   return (
-    <section ref={sectionRef} className="relative bg-black" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
+    <section ref={sectionRef} className="relative bg-black snap-start" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
+      {/* Scroll Snap Checkpoints for Hero Content Chapters */}
+      <div className="absolute top-0 left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
+      <div className="absolute top-[15.55%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
+      <div className="absolute top-[31.11%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
+      <div className="absolute top-[46.66%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
+      <div className="absolute top-[60.66%] left-0 w-full h-px pointer-events-none snap-start snap-always" aria-hidden="true" />
+
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
 
