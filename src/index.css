@@ -112,6 +112,24 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+  }
+
+  [data-section],
+  [data-webild-section],
+  footer,
+  .snap-start {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  #acclaim,
+  #services,
+  #playground,
+  #impact,
+  #process,
+  #contact {
+    scroll-margin-top: 4rem;
   }
 
   * {
