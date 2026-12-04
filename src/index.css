@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #0a705f;
-  --primary-cta-text: #fafffb;
-  --secondary-cta: #ffffff;
-  --secondary-cta-text: #001a0a;
-  --background-accent: #a8d9be;
+  --primary-cta: #2a2928;
+  --primary-cta-text: #f5f4ef;
+  --secondary-cta: #ecebea;
+  --secondary-cta-text: #2a2928;
+  --background-accent: #ffffff;
 
-  --background: #fafffb;
-  --foreground: #001a0a;
-  --card: #ffffff;
+  --background: #f5f4ef;
+  --foreground: #2a2928;
+  --card: #dad6cd;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,22 +25,22 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #062212;
-  --muted-foreground: #87958a;
+  --muted: #31302f;
+  --muted-foreground: #999795;
   --accent: var(--background-accent);
-  --accent-foreground: #001204;
-  --deep: #d1d9d2;
-  --deep-foreground: #001607;
+  --accent-foreground: #232221;
+  --deep: #d4d3ce;
+  --deep-foreground: #262625;
   --destructive: #ef4444;
   --destructive-foreground: #1b1b1b;
-  --border: #c9d2cb;
-  --input: #0d2818;
+  --border: #cdcdc8;
+  --input: #373534;
   --ring: var(--primary-cta);
-  --tint-1: #536759;
-  --tint-2: #364c3d;
-  --tint-3: #1b3324;
+  --tint-1: #706e6c;
+  --tint-2: #575654;
+  --tint-3: #41403e;
 
-  --font-heading: "Montserrat", Georgia, Helvetica, Arial, sans-serif;
+  --font-heading: "Public Sans", Georgia, Helvetica, Arial, sans-serif;
   --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 400;
@@ -308,16 +308,16 @@ footer[data-section="footer"] > div {
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: #ffffff;
+  --card: #dad6cd;
   --card-foreground: var(--deep-foreground);
   --primary: var(--deep-foreground);
   --primary-foreground: var(--deep);
   --secondary: color-mix(in srgb, var(--deep-foreground) 10%, var(--deep));
   --secondary-foreground: var(--deep-foreground);
-  --muted: #062212;
-  --muted-foreground: #87958a;
-  --border: #c9d2cb;
-  --input: #0d2818;
+  --muted: #31302f;
+  --muted-foreground: #999795;
+  --border: #cdcdc8;
+  --input: #373534;
   --ring: var(--deep-foreground);
   background-color: var(--background);
   color: var(--foreground);
