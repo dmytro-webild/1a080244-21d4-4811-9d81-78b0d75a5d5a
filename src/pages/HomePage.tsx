@@ -1,3 +1,5 @@
+import { useLenis } from "lenis/react";
+import { useEffect, useRef } from "react";
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
 import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
@@ -7,9 +9,113 @@ import FeaturesStatCards from "@/components/sections/features/FeaturesStatCards"
 import AppearOnScroll from "@/components/animation/AppearOnScroll";
 import { TrendingUp, Zap, Sparkles, Award, Compass, Layers, Cpu, Rocket } from "lucide-react";
 
+function SmoothScrollSnapper() {
+  const userInteractingRef = useRef(false);
+  const lastScrollTimeRef = useRef(0);
+  const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    lastScrollTimeRef.current = Date.now();
+    const onTouchStart = () => {
+      userInteractingRef.current = true;
+    };
+    const onTouchEnd = () => {
+      userInteractingRef.current = false;
+      lastScrollTimeRef.current = Date.now();
+    };
+    const onWheel = () => {
+      lastScrollTimeRef.current = Date.now();
+    };
+
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchend", onTouchEnd, { passive: true });
+    window.addEventListener("wheel", onWheel, { passive: true });
+
+    return () => {
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchend", onTouchEnd);
+      window.removeEventListener("wheel", onWheel);
+    };
+  }, []);
+
+  useLenis((lenis) => {
+    if (!lenis) return;
+
+    if (Math.abs(lenis.velocity) > 0.1) {
+      lastScrollTimeRef.current = Date.now();
+    }
+
+    if (timeoutRef.current) {
+      clearTimeout(timeoutRef.current);
+    }
+
+    timeoutRef.current = setTimeout(() => {
+      if (userInteractingRef.current) return;
+      if (Math.abs(lenis.velocity) > 0.5) return;
+      if (Date.now() - lastScrollTimeRef.current < 100) return;
+
+      const targets: number[] = [];
+
+      // 1. Hero 3D Sequence text checkpoints
+      const heroEl = document.getElementById("hero");
+      if (heroEl) {
+        const heroRect = heroEl.getBoundingClientRect();
+        const heroTop = heroRect.top + lenis.scroll;
+        const heroHeight = heroEl.offsetHeight;
+        const heroScrollable = heroHeight - window.innerHeight;
+
+        if (heroScrollable > 0) {
+          targets.push(heroTop + 0.00 * heroScrollable); // Intro text
+          targets.push(heroTop + 0.20 * heroScrollable); // Chapter 01
+          targets.push(heroTop + 0.40 * heroScrollable); // Chapter 02
+          targets.push(heroTop + 0.60 * heroScrollable); // Chapter 03
+          targets.push(heroTop + 0.85 * heroScrollable); // 3D Logo scene
+        }
+      }
+
+      // 2. Page section checkpoints
+      const sectionIds = ["acclaim", "services", "playground", "impact", "process", "contact"];
+      sectionIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          const top = rect.top + lenis.scroll;
+          targets.push(top);
+        }
+      });
+
+      if (!targets.length) return;
+
+      const currentY = lenis.scroll;
+
+      let closestTarget = targets[0];
+      let minDistance = Math.abs(currentY - targets[0]);
+
+      for (let i = 1; i < targets.length; i++) {
+        const dist = Math.abs(currentY - targets[i]);
+        if (dist < minDistance) {
+          minDistance = dist;
+          closestTarget = targets[i];
+        }
+      }
+
+      const threshold = Math.min(window.innerHeight * 0.42, 380);
+      if (minDistance > 8 && minDistance < threshold) {
+        lenis.scrollTo(closestTarget, {
+          duration: 0.9,
+          easing: (t: number) => 1 - Math.pow(1 - t, 3),
+        });
+      }
+    }, 130);
+  });
+
+  return null;
+}
+
 export default function HomePage() {
   return (
     <>
+      <SmoothScrollSnapper />
       {/* 01 HERO SECTION */}
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
