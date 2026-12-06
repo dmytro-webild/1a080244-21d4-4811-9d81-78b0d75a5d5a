@@ -215,7 +215,7 @@ function App() {
   useExternalLinksNewTab()
   useRenderProbe()
   return (
-    <ReactLenis root options={{ naiveDimensions: true }}>
+    <ReactLenis root options={{ lerp: 0.08, duration: 1.2, smoothWheel: true }}>
       <RenderErrorBoundary>
         <Suspense
           fallback={

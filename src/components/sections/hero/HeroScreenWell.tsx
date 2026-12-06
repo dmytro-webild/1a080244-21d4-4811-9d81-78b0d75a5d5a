@@ -703,14 +703,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   }, [screens, chapters]);
 
   return (
-    <section ref={sectionRef} className="relative bg-black snap-start" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
-      {/* Scroll Snap Checkpoints for Hero Content Chapters */}
-      <div className="absolute top-0 left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
-      <div className="absolute top-[20%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
-      <div className="absolute top-[40%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
-      <div className="absolute top-[60%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
-      <div className="absolute top-[80%] left-0 w-full h-px pointer-events-none snap-checkpoint" aria-hidden="true" />
-
+    <section ref={sectionRef} className="relative bg-black" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
 

@@ -112,22 +112,6 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-snap-type: y proximity;
-    scroll-padding-top: max(2rem, 4vh);
-  }
-
-  [data-section],
-  [data-webild-section],
-  footer,
-  .snap-start {
-    scroll-snap-align: start;
-    scroll-snap-stop: normal;
-    scroll-margin-top: max(2rem, 4vh);
-  }
-
-  .snap-checkpoint {
-    scroll-snap-align: start;
-    scroll-snap-stop: normal;
   }
 
   #acclaim,
