@@ -41,7 +41,7 @@ function SmoothScrollSnapper() {
   useLenis((lenis) => {
     if (!lenis) return;
 
-    if (Math.abs(lenis.velocity) > 0.1) {
+    if (Math.abs(lenis.velocity) > 0.05) {
       lastScrollTimeRef.current = Date.now();
     }
 
@@ -51,8 +51,8 @@ function SmoothScrollSnapper() {
 
     timeoutRef.current = setTimeout(() => {
       if (userInteractingRef.current) return;
-      if (Math.abs(lenis.velocity) > 0.5) return;
-      if (Date.now() - lastScrollTimeRef.current < 100) return;
+      if (Math.abs(lenis.velocity) > 0.4) return;
+      if (Date.now() - lastScrollTimeRef.current < 90) return;
 
       const targets: number[] = [];
 
@@ -66,10 +66,10 @@ function SmoothScrollSnapper() {
 
         if (heroScrollable > 0) {
           targets.push(heroTop + 0.00 * heroScrollable); // Intro text
-          targets.push(heroTop + 0.20 * heroScrollable); // Chapter 01
-          targets.push(heroTop + 0.40 * heroScrollable); // Chapter 02
-          targets.push(heroTop + 0.60 * heroScrollable); // Chapter 03
-          targets.push(heroTop + 0.85 * heroScrollable); // 3D Logo scene
+          targets.push(heroTop + 0.19 * heroScrollable); // Chapter 01
+          targets.push(heroTop + 0.39 * heroScrollable); // Chapter 02
+          targets.push(heroTop + 0.59 * heroScrollable); // Chapter 03
+          targets.push(heroTop + 0.78 * heroScrollable); // 3D Logo scene & hint
         }
       }
 
@@ -79,10 +79,18 @@ function SmoothScrollSnapper() {
         const el = document.getElementById(id);
         if (el) {
           const rect = el.getBoundingClientRect();
-          const top = rect.top + lenis.scroll;
+          const top = rect.top + lenis.scroll - (id === "acclaim" ? 0 : 64);
           targets.push(top);
         }
       });
+
+      // 3. Footer checkpoint
+      const footerEl = document.querySelector('footer[data-section="footer"]');
+      if (footerEl) {
+        const rect = footerEl.getBoundingClientRect();
+        const top = rect.top + lenis.scroll - 64;
+        targets.push(top);
+      }
 
       if (!targets.length) return;
 
@@ -99,14 +107,13 @@ function SmoothScrollSnapper() {
         }
       }
 
-      const threshold = Math.min(window.innerHeight * 0.42, 380);
-      if (minDistance > 8 && minDistance < threshold) {
+      if (minDistance > 6) {
         lenis.scrollTo(closestTarget, {
-          duration: 0.9,
+          duration: 0.85,
           easing: (t: number) => 1 - Math.pow(1 - t, 3),
         });
       }
-    }, 130);
+    }, 110);
   });
 
   return null;
@@ -147,24 +154,24 @@ export default function HomePage() {
               index: "01",
               title: "Evolution isn't subtle. Your brand shouldn't be either.",
               description: "We rebuild your digital presence to dominate your market, engage decision makers, and convert traffic into qualified leads.",
-              from: 0.10,
-              to: 0.30,
+              from: 0.06,
+              to: 0.32,
               align: "left"
             },
             {
               index: "02",
               title: "Targeted lead generation built into every pixel.",
               description: "Bespoke digital experiences engineered to attract high-value clients, accelerate revenue, and outshine your competitors.",
-              from: 0.30,
-              to: 0.50,
+              from: 0.26,
+              to: 0.52,
               align: "right"
             },
             {
               index: "03",
               title: "Ready to accelerate your revenue growth?",
               description: "Your digital evolution starts here.",
-              from: 0.50,
-              to: 0.70,
+              from: 0.46,
+              to: 0.72,
               align: "left",
               cta: { text: "Contact Us", href: "#contact" }
             }
