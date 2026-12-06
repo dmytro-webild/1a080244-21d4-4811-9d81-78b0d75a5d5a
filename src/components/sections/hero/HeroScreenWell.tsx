@@ -656,10 +656,10 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
           cueMarkers(chapterRefs.current[i], showing ? "play" : "reset");
         }
       });
-      const hintIn = Math.min(range(p, 0.66, 0.72), 1 - range(p, 0.82, 0.88));
+      const hintIn = Math.min(range(p, 0.66, 0.74), 1 - range(p, 0.84, 0.90));
       setOpacity(hintRef.current, hintIn);
 
-      const fade = range(p, 0.84, 0.98);
+      const fade = range(p, 0.88, 0.98);
       setOpacity(hudRef.current, Math.min(introIn, 1 - fade));
       const fadeValue = fade.toFixed(3);
       if (fadeRef.current && fadeRef.current.style.opacity !== fadeValue) fadeRef.current.style.opacity = fadeValue;
