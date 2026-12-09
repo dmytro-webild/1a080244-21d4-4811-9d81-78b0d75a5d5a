@@ -11,38 +11,47 @@ import { TrendingUp, Zap, Sparkles, Award, Compass, Layers, Cpu, Rocket } from "
 
 function SmoothScrollSnapper() {
   const userInteractingRef = useRef(false);
-  const lastScrollTimeRef = useRef(0);
+  const lastInteractionTimeRef = useRef(0);
   const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
-    lastScrollTimeRef.current = Date.now();
+    const markInteraction = () => {
+      lastInteractionTimeRef.current = Date.now();
+    };
+
     const onTouchStart = () => {
       userInteractingRef.current = true;
+      markInteraction();
     };
     const onTouchEnd = () => {
       userInteractingRef.current = false;
-      lastScrollTimeRef.current = Date.now();
+      markInteraction();
     };
     const onWheel = () => {
-      lastScrollTimeRef.current = Date.now();
+      markInteraction();
+    };
+    const onKeyDown = () => {
+      markInteraction();
     };
 
     window.addEventListener("touchstart", onTouchStart, { passive: true });
     window.addEventListener("touchend", onTouchEnd, { passive: true });
     window.addEventListener("wheel", onWheel, { passive: true });
+    window.addEventListener("keydown", onKeyDown, { passive: true });
 
     return () => {
       window.removeEventListener("touchstart", onTouchStart);
       window.removeEventListener("touchend", onTouchEnd);
       window.removeEventListener("wheel", onWheel);
+      window.removeEventListener("keydown", onKeyDown);
     };
   }, []);
 
   useLenis((lenis) => {
     if (!lenis) return;
 
-    if (Math.abs(lenis.velocity) > 0.05) {
-      lastScrollTimeRef.current = Date.now();
+    if (Math.abs(lenis.velocity) > 0.001 || lenis.isScrolling) {
+      lastInteractionTimeRef.current = Date.now();
     }
 
     if (timeoutRef.current) {
@@ -51,8 +60,8 @@ function SmoothScrollSnapper() {
 
     timeoutRef.current = setTimeout(() => {
       if (userInteractingRef.current) return;
-      if (Math.abs(lenis.velocity) > 0.4) return;
-      if (Date.now() - lastScrollTimeRef.current < 90) return;
+      if (Math.abs(lenis.velocity) > 0.01) return;
+      if (Date.now() - lastInteractionTimeRef.current < 450) return;
 
       const targets: number[] = [];
 
@@ -107,13 +116,14 @@ function SmoothScrollSnapper() {
         }
       }
 
-      if (minDistance > 6) {
+      // Only gently align when already close (within 80px) to prevent acceleration or distant jumps
+      if (minDistance > 3 && minDistance <= 80) {
         lenis.scrollTo(closestTarget, {
-          duration: 0.85,
-          easing: (t: number) => 1 - Math.pow(1 - t, 3),
+          duration: 0.5,
+          easing: (t: number) => 1 - Math.pow(1 - t, 2),
         });
       }
-    }, 110);
+    }, 150);
   });
 
   return null;
