@@ -146,14 +146,8 @@ export default function Layout() {
                 340% Avg Lead Increase · 2.8x Revenue Growth · 100% Market Differentiation
               </p>
               <div className="flex items-center gap-3">
-                <a href="https://twitter.com" target="_blank" rel="noreferrer" className="p-2 rounded-full border border-border text-xs hover:border-accent hover:text-accent transition-colors">
-                  X (Twitter)
-                </a>
                 <a href="https://instagram.com" target="_blank" rel="noreferrer" className="p-2 rounded-full border border-border text-xs hover:border-accent hover:text-accent transition-colors">
                   Instagram
-                </a>
-                <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="p-2 rounded-full border border-border text-xs hover:border-accent hover:text-accent transition-colors">
-                  LinkedIn
                 </a>
               </div>
             </div>
