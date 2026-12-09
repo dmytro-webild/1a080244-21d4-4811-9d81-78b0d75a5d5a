@@ -39,7 +39,7 @@ export default function Layout() {
   const [copied, setCopied] = useState(false);
 
   const copyEmail = () => {
-    navigator.clipboard.writeText("hello@evlo.co");
+    navigator.clipboard.writeText("admin@evlodigital.com");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -85,7 +85,7 @@ export default function Layout() {
                 onClick={copyEmail}
                 className="btn-secondary rounded-full text-xs font-mono"
               >
-                {copied ? "Copied to clipboard!" : "Copy: hello@evlo.co"}
+                {copied ? "Copied to clipboard!" : "Copy: admin@evlodigital.com"}
               </button>
               <a href="#contact" className="btn-primary rounded-full">
                 Evolve My Brand <ArrowUpRight className="w-4 h-4" />
@@ -113,6 +113,9 @@ export default function Layout() {
               <h3 className="text-2xl font-heading tracking-tight text-foreground">Evlo Digital</h3>
               <p className="text-xs text-muted-foreground leading-relaxed max-w-xs">
                 A catalyst for professional growth. We evolve business presence online, capture targeted leads, and drive accelerated revenue for market leaders.
+              </p>
+              <p className="text-xs font-mono text-accent">
+                <a href="mailto:admin@evlodigital.com" className="hover:underline">admin@evlodigital.com</a>
               </p>
             </div>
 

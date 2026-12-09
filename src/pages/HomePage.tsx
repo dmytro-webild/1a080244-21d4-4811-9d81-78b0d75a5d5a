@@ -394,10 +394,10 @@ export default function HomePage() {
           label="Get In Touch"
           title="Start your digital evolution"
           description="Let's discuss how Evlo Digital can elevate your online presence, generate targeted leads, and drive revenue growth. We reply within 24 hours."
-          email="hello@evlo.co"
+          email="admin@evlodigital.com"
           cta={{
             text: "Book a Call",
-            href: "mailto:hello@evlo.co"
+            href: "mailto:admin@evlodigital.com"
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"
