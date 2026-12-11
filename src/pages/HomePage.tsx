@@ -14,7 +14,7 @@ export default function HomePage() {
       <SiteLoadingBar brand="Evlo Digital" duration={2.2} />
 
       {/* 01 HERO SECTION */}
-      <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
+      <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="relative w-full" data-scene>
         <HeroScreenWell
           brand="Evlo Digital"
           screens={[

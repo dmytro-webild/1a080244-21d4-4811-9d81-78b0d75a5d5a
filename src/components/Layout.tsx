@@ -1,7 +1,7 @@
 import { Outlet } from "react-router-dom";
 import NavbarGlidePill from "@/components/navbars/NavbarGlidePill";
 import ContactModal from "@/components/sections/contact/ContactModal";
-import { ArrowUpRight, Globe } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Globe } from "lucide-react";
 import { useEffect, useState } from "react";
 
 function DigitalClock({ timeZone, label }: { timeZone: string; label: string }) {
@@ -37,6 +37,24 @@ function DigitalClock({ timeZone, label }: { timeZone: string; label: string }) 
 
 export default function Layout() {
   const [copied, setCopied] = useState(false);
+  const [showBackToTop, setShowBackToTop] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setShowBackToTop(window.scrollY > 300);
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  const scrollToTop = (e?: React.MouseEvent) => {
+    if (e) e.preventDefault();
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
 
   const copyEmail = () => {
     navigator.clipboard.writeText("admin@evlodigital.com");
@@ -159,13 +177,31 @@ export default function Layout() {
             <div className="flex items-center gap-6">
               <span>Privacy Policy</span>
               <span>Terms of Engagement</span>
-              <a href="#hero" className="hover:text-accent transition-colors flex items-center gap-1">
+              <button
+                type="button"
+                onClick={scrollToTop}
+                className="hover:text-accent transition-colors flex items-center gap-1 cursor-pointer bg-transparent border-0 p-0 text-xs font-mono text-muted-foreground"
+              >
                 Back to top ↑
-              </a>
+              </button>
             </div>
           </div>
         </div>
       </footer>
+
+      {/* Floating Back to Top Button */}
+      <button
+        type="button"
+        onClick={scrollToTop}
+        aria-label="Back to top"
+        className={`fixed bottom-6 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-border/80 bg-card/80 text-foreground shadow-lg backdrop-blur-md transition-all duration-300 hover:bg-accent hover:text-white hover:border-accent hover:scale-110 active:scale-95 cursor-pointer ${
+          showBackToTop
+            ? "opacity-100 translate-y-0 pointer-events-auto"
+            : "opacity-0 translate-y-4 pointer-events-none"
+        }`}
+      >
+        <ArrowUp className="w-5 h-5" />
+      </button>
 
       <ContactModal />
     </div>
