@@ -45,7 +45,7 @@ export default function Layout() {
   };
 
   return (
-    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground selection:bg-accent selection:text-white">
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground selection:bg-accent selection:text-white w-full max-w-full overflow-x-hidden">
       <header data-webild-section="Header">
         <NavbarGlidePill
           brand="Evlo Digital"
@@ -60,11 +60,11 @@ export default function Layout() {
         />
       </header>
 
-      <main className="flex-grow">
+      <main className="flex-grow w-full max-w-full overflow-x-hidden">
         <Outlet />
       </main>
 
-      <footer data-section="footer" className="border-t border-border bg-card/60 pt-20 pb-12 text-card-foreground">
+      <footer data-section="footer" className="border-t border-border bg-card/60 pt-20 pb-12 text-card-foreground w-full max-w-full overflow-hidden">
         <div className="mx-auto w-[var(--container)] space-y-16">
           {/* Top Banner */}
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 pb-12 border-b border-border/60">
@@ -80,10 +80,10 @@ export default function Layout() {
                 Ready to evolve your business &amp; outshine competitors?
               </h2>
             </div>
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center gap-3 sm:gap-4 w-full sm:w-auto">
               <button
                 onClick={copyEmail}
-                className="btn-secondary rounded-full text-xs font-mono"
+                className="btn-secondary rounded-full text-xs font-mono max-w-full truncate"
               >
                 {copied ? "Copied to clipboard!" : "Copy: admin@evlodigital.com"}
               </button>
@@ -94,11 +94,11 @@ export default function Layout() {
           </div>
 
           {/* Timezones bar */}
-          <div className="flex flex-wrap items-center justify-between gap-6 py-4 px-6 rounded-2xl bg-background/50 border border-border/50">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 py-4 px-4 sm:px-6 rounded-2xl bg-background/50 border border-border/50 w-full overflow-hidden">
             <div className="flex items-center gap-2 text-xs text-muted-foreground font-mono">
               <Globe className="w-3.5 h-3.5 text-accent" /> Global Presence
             </div>
-            <div className="flex flex-wrap items-center gap-6">
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
               <DigitalClock timeZone="Europe/London" label="London" />
               <DigitalClock timeZone="Europe/Paris" label="Paris" />
               <DigitalClock timeZone="America/New_York" label="New York" />

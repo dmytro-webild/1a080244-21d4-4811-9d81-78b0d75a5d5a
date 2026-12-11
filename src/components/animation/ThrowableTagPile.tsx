@@ -460,7 +460,7 @@ const ThrowableTagPile = ({ tags = DEFAULT_TAGS,className = "" }: ThrowableTagPi
             tagRefs.current[index] = el;
           }}
           className={cn(
-            "flex items-center justify-center whitespace-nowrap rounded-full px-5 py-3 md:px-7 md:py-4 text-base md:text-2xl font-medium select-none",
+            "flex items-center justify-center whitespace-nowrap rounded-full px-3.5 py-2 text-xs sm:text-sm md:text-2xl md:px-7 md:py-4 font-medium select-none",
             !isStatic && "absolute top-0 left-0 opacity-0 touch-none cursor-grab active:cursor-grabbing will-change-transform",
             index % 3 === 0 ? "btn-primary bg-primary text-primary-foreground" : "bg-background text-foreground border border-foreground/10"
           )}
