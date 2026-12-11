@@ -183,28 +183,19 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
               />
             </div>
 
-            {/* Service Interested In */}
+            {/* How can we help? */}
             <div className="space-y-1.5">
-              <label htmlFor="modal-service" className="block text-xs font-mono uppercase tracking-wider text-white/80">
-                Service Interested In <span className="text-accent">*</span>
+              <label htmlFor="modal-inquiry" className="block text-xs font-mono uppercase tracking-wider text-white/80">
+                How can we help? <span className="text-accent">*</span>
               </label>
-              <div className="relative">
-                <select
-                  id="modal-service"
-                  name="service"
-                  required
-                  defaultValue=""
-                  className="w-full appearance-none rounded-xl border border-white/15 bg-neutral-900 px-4 py-2.5 pr-10 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent cursor-pointer"
-                >
-                  <option value="" disabled className="bg-neutral-900 text-white/50">Select service option</option>
-                  <option value="3D Animation Website Build" className="bg-neutral-900 text-white">3D Animation Website Build</option>
-                  <option value="Revenue Accelerator" className="bg-neutral-900 text-white">Revenue Accelerator</option>
-                  <option value="Evolving Digital Presence" className="bg-neutral-900 text-white">Evolving Digital Presence</option>
-                  <option value="Custom Web Design & Development" className="bg-neutral-900 text-white">Custom Web Design & Development</option>
-                  <option value="Lead Generation & Ads Campaign" className="bg-neutral-900 text-white">Lead Generation & Ads Campaign</option>
-                </select>
-                <ChevronDown className="absolute right-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-white/60 pointer-events-none" />
-              </div>
+              <input
+                type="text"
+                id="modal-inquiry"
+                name="inquiry"
+                required
+                placeholder="e.g. Redesign our website & drive targeted leads"
+                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
+              />
             </div>
 
             {/* Budget */}
