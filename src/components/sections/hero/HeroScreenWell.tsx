@@ -579,10 +579,10 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
 
       const diveT = range(p, 0.02, 0.74);
       const dive = diveT * 0.7 + easeInOut(diveT) * 0.3;
-      const plunge = Math.pow(range(p, 0.74, 0.94), 2);
-      const camY = THREE.MathUtils.lerp(topY + 3.2, floorY + 8.5, dive) - plunge * 5.6;
+      const plunge = Math.pow(range(p, 0.72, 0.98), 2);
+      const camY = THREE.MathUtils.lerp(topY + 3.2, floorY + 8.5, dive) - plunge * 9.5;
       camera.position.set(pointer.x * 0.35, camY, pointer.y * 0.35);
-      const roll = dive * 0.9 + plunge * 0.6 + velocity * 0.08;
+      const roll = dive * 0.9 + plunge * 0.8 + velocity * 0.08;
       camera.up.set(Math.sin(roll), 0, -Math.cos(roll));
       camera.lookAt(pointer.x * 0.9, camY - 10, pointer.y * 0.9);
 
@@ -703,7 +703,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   }, [screens, chapters]);
 
   return (
-    <section ref={sectionRef} className="relative bg-black" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
+    <section ref={sectionRef} className="relative bg-black w-full max-w-full overflow-hidden" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
 
