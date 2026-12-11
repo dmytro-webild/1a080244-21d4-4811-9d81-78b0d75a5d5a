@@ -63,7 +63,7 @@ export default function HomePage() {
               cta: { text: "Contact Us", href: "#contact" }
             }
           ]}
-          length={4.5}
+          length={6.5}
           scrollHint="Scroll to explore"
           interactionHint="Hover to scatter · Drag to spin"
         />

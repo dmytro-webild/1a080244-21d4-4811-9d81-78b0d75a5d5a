@@ -703,7 +703,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   }, [screens, chapters]);
 
   return (
-    <section ref={sectionRef} className="relative bg-black w-full max-w-full overflow-hidden" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
+    <section ref={sectionRef} className="relative bg-black w-full max-w-full overflow-x-clip" style={{ height: `${length * 100}svh` }} aria-label={intro.title}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
 

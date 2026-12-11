@@ -45,7 +45,7 @@ export default function Layout() {
   };
 
   return (
-    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground selection:bg-accent selection:text-white w-full max-w-full overflow-x-hidden">
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground selection:bg-accent selection:text-white w-full max-w-full overflow-x-clip">
       <header data-webild-section="Header">
         <NavbarGlidePill
           brand="Evlo Digital"
@@ -60,7 +60,7 @@ export default function Layout() {
         />
       </header>
 
-      <main className="flex-grow w-full max-w-full overflow-x-hidden">
+      <main className="flex-grow w-full max-w-full overflow-x-clip">
         <Outlet />
       </main>
 
