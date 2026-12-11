@@ -49,6 +49,7 @@ function SmoothScrollSnapper() {
 
   useLenis((lenis) => {
     if (!lenis) return;
+    if (window.innerWidth < 768 || window.matchMedia("(pointer: coarse)").matches) return;
 
     if (Math.abs(lenis.velocity) > 0.001 || lenis.isScrolling) {
       lastInteractionTimeRef.current = Date.now();
@@ -134,7 +135,7 @@ export default function HomePage() {
     <>
       <SmoothScrollSnapper />
       {/* 01 HERO SECTION */}
-      <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
+      <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents max-w-full overflow-hidden" data-scene>
         <HeroScreenWell
           brand="Evlo Digital"
           screens={[
@@ -193,7 +194,7 @@ export default function HomePage() {
       </div>
 
       {/* 02 MARQUEE ACCLAIM BADGES */}
-      <div id="acclaim" data-webild-section="WavyMarquee" data-webild-section-id="WavyMarquee-1" data-section="marquee" className="py-10 border-y border-border/50 overflow-hidden bg-card/40">
+      <div id="acclaim" data-webild-section="WavyMarquee" data-webild-section-id="WavyMarquee-1" data-section="marquee" className="py-10 border-y border-border/50 overflow-hidden bg-card/40 max-w-full">
         <WavyMarquee
           speed={70}
           items={[
@@ -210,7 +211,7 @@ export default function HomePage() {
       </div>
 
       {/* 03 SERVICES PARTICLE BENTO */}
-      <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
+      <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" className="max-w-full overflow-hidden" data-scene>
         <ServicesParticleBento
           label="Capabilities"
           title="How we evolve your business"
@@ -254,8 +255,8 @@ export default function HomePage() {
       </div>
 
       {/* 05 INTERACTIVE PHYSICS PLAYGROUND */}
-      <div id="playground" data-webild-section="ThrowableTagPile" data-webild-section-id="ThrowableTagPile-1" data-section="interactive" className="py-24 md:py-36 bg-card/30 border-y border-border/60">
-        <div className="mx-auto w-[var(--container)] space-y-12">
+      <div id="playground" data-webild-section="ThrowableTagPile" data-webild-section-id="ThrowableTagPile-1" data-section="interactive" className="py-24 md:py-36 bg-card/30 border-y border-border/60 max-w-full overflow-hidden">
+        <div className="mx-auto w-[var(--container)] space-y-12 max-w-full overflow-hidden">
           <div className="max-w-2xl space-y-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-accent/20 bg-accent/10 px-3.5 py-1 text-xs font-mono text-accent">
               <Sparkles className="w-3.5 h-3.5" /> Growth Catalyst Engine
@@ -268,7 +269,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="h-[360px] md:h-[480px] w-full rounded-2xl border border-border/70 bg-background/60 p-4 relative shadow-2xl">
+          <div className="h-[360px] md:h-[480px] w-full rounded-2xl border border-border/70 bg-background/60 p-4 relative shadow-2xl overflow-hidden max-w-full">
             <ThrowableTagPile
               tags={[
                 "Evolving Digital Presence",
@@ -295,7 +296,7 @@ export default function HomePage() {
       </div>
 
       {/* 06 CLIENT IMPACT STAT CARDS */}
-      <div id="impact" data-webild-section="FeaturesStatCards" data-webild-section-id="FeaturesStatCards-1" data-section="features">
+      <div id="impact" data-webild-section="FeaturesStatCards" data-webild-section-id="FeaturesStatCards-1" data-section="features" className="max-w-full overflow-hidden">
         <FeaturesStatCards
           tag="Proven Impact"
           title="Empirical growth for ambitious brands"
