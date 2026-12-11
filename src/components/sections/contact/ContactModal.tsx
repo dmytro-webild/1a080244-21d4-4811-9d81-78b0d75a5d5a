@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { useSiteForm } from "@/components/kit/submitForm";
-import { ArrowRight, CheckCircle2, AlertCircle, Loader2, ShieldCheck, Sparkles, X } from "lucide-react";
+import { ArrowRight, CheckCircle2, AlertCircle, Loader2, ShieldCheck, Sparkles, X, ChevronDown } from "lucide-react";
 
 export type ContactModalProps = {
   isOpen?: boolean;
@@ -188,14 +188,23 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
               <label htmlFor="modal-service" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Service Interested In <span className="text-accent">*</span>
               </label>
-              <input
-                type="text"
-                id="modal-service"
-                name="service"
-                required
-                placeholder="e.g. Website design, custom features, lead generation..."
-                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-white/40 backdrop-blur-md transition-all focus:border-accent focus:bg-white/10 focus:outline-none focus:ring-1 focus:ring-accent"
-              />
+              <div className="relative">
+                <select
+                  id="modal-service"
+                  name="service"
+                  required
+                  defaultValue=""
+                  className="w-full appearance-none rounded-xl border border-white/15 bg-neutral-900 px-4 py-2.5 pr-10 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent cursor-pointer"
+                >
+                  <option value="" disabled className="bg-neutral-900 text-white/50">Select service option</option>
+                  <option value="3D Animation Website Build" className="bg-neutral-900 text-white">3D Animation Website Build</option>
+                  <option value="Revenue Accelerator" className="bg-neutral-900 text-white">Revenue Accelerator</option>
+                  <option value="Evolving Digital Presence" className="bg-neutral-900 text-white">Evolving Digital Presence</option>
+                  <option value="Custom Web Design & Development" className="bg-neutral-900 text-white">Custom Web Design & Development</option>
+                  <option value="Lead Generation & Ads Campaign" className="bg-neutral-900 text-white">Lead Generation & Ads Campaign</option>
+                </select>
+                <ChevronDown className="absolute right-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-white/60 pointer-events-none" />
+              </div>
             </div>
 
             {/* Budget */}
@@ -203,19 +212,22 @@ export default function ContactModal({ isOpen: externalIsOpen, onClose: external
               <label htmlFor="modal-budget" className="block text-xs font-mono uppercase tracking-wider text-white/80">
                 Budget <span className="text-accent">*</span>
               </label>
-              <select
-                id="modal-budget"
-                name="budget"
-                required
-                defaultValue=""
-                className="w-full rounded-xl border border-white/15 bg-neutral-900 px-4 py-2.5 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
-              >
-                <option value="" disabled className="bg-neutral-900 text-white/50">Select budget range</option>
-                <option value="Under $5,000" className="bg-neutral-900 text-white">Under $5,000</option>
-                <option value="$5,000 - $15,000" className="bg-neutral-900 text-white">$5,000 - $15,000</option>
-                <option value="$15,000 - $30,000" className="bg-neutral-900 text-white">$15,000 - $30,000</option>
-                <option value="$30,000+" className="bg-neutral-900 text-white">$30,000+</option>
-              </select>
+              <div className="relative">
+                <select
+                  id="modal-budget"
+                  name="budget"
+                  required
+                  defaultValue=""
+                  className="w-full appearance-none rounded-xl border border-white/15 bg-neutral-900 px-4 py-2.5 pr-10 text-sm text-white backdrop-blur-md transition-all focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent cursor-pointer"
+                >
+                  <option value="" disabled className="bg-neutral-900 text-white/50">Select budget range</option>
+                  <option value="Under $5,000" className="bg-neutral-900 text-white">Under $5,000</option>
+                  <option value="$5,000 - $15,000" className="bg-neutral-900 text-white">$5,000 - $15,000</option>
+                  <option value="$15,000 - $30,000" className="bg-neutral-900 text-white">$15,000 - $30,000</option>
+                  <option value="$30,000+" className="bg-neutral-900 text-white">$30,000+</option>
+                </select>
+                <ChevronDown className="absolute right-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-white/60 pointer-events-none" />
+              </div>
             </div>
           </div>
 
