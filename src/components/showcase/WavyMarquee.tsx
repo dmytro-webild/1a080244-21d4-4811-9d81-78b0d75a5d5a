@@ -180,7 +180,7 @@ const WavyMarquee = ({ items, direction = -1, speed = 100, itemClassName, ariaLa
   }, [count, copies, direction, speed, scrollReact, scrollVelocity]);
 
   return (
-    <div ref={rootRef} role="region" aria-label={ariaLabel} className={cn("relative w-full max-w-full cursor-grab touch-pan-y select-none overflow-hidden", className)}>
+    <div ref={rootRef} role="region" aria-label={ariaLabel} className={cn("relative w-full cursor-grab touch-pan-y select-none overflow-x-clip", className)}>
       <ul className="sr-only">
         {items.map((item, i) => (item.text || item.alt ? <li key={i}>{item.text ?? item.alt}</li> : null))}
       </ul>

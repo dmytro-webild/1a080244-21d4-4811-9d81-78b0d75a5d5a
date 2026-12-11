@@ -60,12 +60,12 @@ export default function Layout() {
         />
       </header>
 
-      <main className="flex-grow w-full max-w-full overflow-hidden">
+      <main className="flex-grow">
         <Outlet />
       </main>
 
-      <footer data-section="footer" className="border-t border-border bg-card/60 pt-20 pb-12 text-card-foreground w-full max-w-full overflow-hidden">
-        <div className="mx-auto w-[var(--container)] space-y-16 max-w-full">
+      <footer data-section="footer" className="border-t border-border bg-card/60 pt-20 pb-12 text-card-foreground">
+        <div className="mx-auto w-[var(--container)] space-y-16">
           {/* Top Banner */}
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 pb-12 border-b border-border/60">
             <div>
@@ -80,14 +80,14 @@ export default function Layout() {
                 Ready to evolve your business &amp; outshine competitors?
               </h2>
             </div>
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
+            <div className="flex items-center gap-4">
               <button
                 onClick={copyEmail}
-                className="btn-secondary rounded-full text-xs font-mono max-w-full truncate"
+                className="btn-secondary rounded-full text-xs font-mono"
               >
                 {copied ? "Copied to clipboard!" : "Copy: admin@evlodigital.com"}
               </button>
-              <a href="#contact" className="btn-primary rounded-full justify-center">
+              <a href="#contact" className="btn-primary rounded-full">
                 Evolve My Brand <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>

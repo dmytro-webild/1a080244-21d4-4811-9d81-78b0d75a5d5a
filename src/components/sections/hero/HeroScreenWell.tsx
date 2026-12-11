@@ -720,8 +720,8 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
           <p className="text-sm font-medium tracking-tight">{brand}</p>
         </div>
 
-        <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-white max-w-full overflow-hidden">
-          <MarkerText as="h1" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(2.75rem,12vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [overflow-wrap:anywhere] break-words [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
+        <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-white">
+          <MarkerText as="h1" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
           <p className="max-w-md text-base text-white/70 md:text-lg">{intro.description}</p>
           {intro.cta && (
             <div className="pointer-events-auto mt-2">
@@ -743,16 +743,16 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
               chapterRefs.current[i] = el;
             }}
             className={
-              "pointer-events-none invisible absolute flex w-[calc(100%-3rem)] max-w-sm flex-col gap-3 text-white opacity-0 " +
+              "pointer-events-none invisible absolute flex max-w-sm flex-col gap-3 text-white opacity-0 " +
               (chapter.align === "left"
                 ? "bottom-10 left-6 md:bottom-14 md:left-10"
                 : chapter.align === "right"
                   ? "right-6 top-24 md:right-10 md:top-28"
-                  : "inset-x-6 top-1/2 -translate-y-1/2 md:inset-0 m-auto h-fit items-center text-center")
+                  : "inset-0 m-auto h-fit items-center text-center")
             }
           >
             <p className="text-xs uppercase tracking-[0.2em] text-white/50">{chapter.index}</p>
-            <MarkerText as="h2" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(1.75rem,5.5vw,3.25rem)] leading-[0.95] tracking-tight [overflow-wrap:anywhere] break-words [filter:drop-shadow(0_6px_28px_rgba(0,0,0,0.7))]">
+            <MarkerText as="h2" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(2rem,3.6vw,3.25rem)] leading-[0.95] tracking-tight [filter:drop-shadow(0_6px_28px_rgba(0,0,0,0.7))]">
               {chapter.title}
             </MarkerText>
             {chapter.description && <p className="text-sm text-white/70 md:text-base">{chapter.description}</p>}
