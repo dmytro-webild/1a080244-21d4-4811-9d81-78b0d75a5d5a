@@ -5,11 +5,14 @@ import WavyMarquee from "@/components/showcase/WavyMarquee";
 import ThrowableTagPile from "@/components/animation/ThrowableTagPile";
 import FeaturesStatCards from "@/components/sections/features/FeaturesStatCards";
 import AppearOnScroll from "@/components/animation/AppearOnScroll";
+import SiteLoadingBar from "@/components/loaders/SiteLoadingBar";
 import { TrendingUp, Zap, Sparkles, Award, Compass, Layers, Cpu, Rocket } from "lucide-react";
 
 export default function HomePage() {
   return (
     <>
+      <SiteLoadingBar brand="Evlo Digital" duration={2.2} />
+
       {/* 01 HERO SECTION */}
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
