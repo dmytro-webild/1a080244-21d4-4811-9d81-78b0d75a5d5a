@@ -23,24 +23,36 @@ function SmoothScrollSnapper() {
       userInteractingRef.current = true;
       markInteraction();
     };
-    const onTouchEnd = () => {
-      userInteractingRef.current = false;
+    const onTouchMove = () => {
+      userInteractingRef.current = true;
       markInteraction();
     };
-    const onWheel = () => {
+    const onTouchEnd = () => {
       markInteraction();
+      setTimeout(() => {
+        userInteractingRef.current = false;
+      }, 800);
+    };
+    const onWheel = () => {
+      userInteractingRef.current = true;
+      markInteraction();
+      setTimeout(() => {
+        userInteractingRef.current = false;
+      }, 250);
     };
     const onKeyDown = () => {
       markInteraction();
     };
 
     window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchmove", onTouchMove, { passive: true });
     window.addEventListener("touchend", onTouchEnd, { passive: true });
     window.addEventListener("wheel", onWheel, { passive: true });
     window.addEventListener("keydown", onKeyDown, { passive: true });
 
     return () => {
       window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchmove", onTouchMove);
       window.removeEventListener("touchend", onTouchEnd);
       window.removeEventListener("wheel", onWheel);
       window.removeEventListener("keydown", onKeyDown);
@@ -61,7 +73,8 @@ function SmoothScrollSnapper() {
     timeoutRef.current = setTimeout(() => {
       if (userInteractingRef.current) return;
       if (Math.abs(lenis.velocity) > 0.01) return;
-      if (Date.now() - lastInteractionTimeRef.current < 450) return;
+      if (Date.now() - lastInteractionTimeRef.current < 600) return;
+      if (window.matchMedia("(pointer: coarse)").matches || window.innerWidth < 768) return;
 
       const targets: number[] = [];
 
