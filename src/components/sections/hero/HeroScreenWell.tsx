@@ -743,12 +743,12 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
               chapterRefs.current[i] = el;
             }}
             className={
-              "pointer-events-none invisible absolute flex w-[calc(100%-3rem)] flex-col gap-3 text-white opacity-0 " +
+              "pointer-events-none invisible absolute flex w-[calc(100%-3rem)] max-w-sm flex-col gap-3 text-white opacity-0 " +
               (chapter.align === "left"
-                ? "max-w-sm bottom-8 left-6 right-auto md:bottom-14 md:left-10"
+                ? "bottom-8 left-6 right-auto md:bottom-14 md:left-10"
                 : chapter.align === "right"
-                  ? "max-w-sm top-20 right-6 left-auto md:top-28 md:right-10"
-                  : "max-w-md inset-x-6 top-1/2 -translate-y-1/2 m-auto h-fit items-center text-center md:inset-0")
+                  ? "top-20 right-6 left-auto md:top-28 md:right-10"
+                  : "inset-x-6 top-1/2 -translate-y-1/2 m-auto h-fit items-center text-center md:inset-0")
             }
           >
             <p className="text-xs uppercase tracking-[0.2em] text-white/50">{chapter.index}</p>

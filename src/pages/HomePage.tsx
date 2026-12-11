@@ -42,43 +42,51 @@ export default function HomePage() {
               title: "Evolution isn't subtle. Your brand shouldn't be either.",
               description: "We rebuild your digital presence to dominate your market, engage decision makers, and convert traffic into qualified leads.",
               from: 0.06,
-              to: 0.30,
+              to: 0.32,
               align: "left"
             },
             {
               index: "02",
               title: "Targeted lead generation built into every pixel.",
               description: "Bespoke digital experiences engineered to attract high-value clients, accelerate revenue, and outshine your competitors.",
-              from: 0.28,
-              to: 0.50,
+              from: 0.26,
+              to: 0.52,
               align: "right"
             },
             {
               index: "03",
               title: "Ready to accelerate your revenue growth?",
               description: "Your digital evolution starts here.",
-              from: 0.48,
-              to: 0.68,
+              from: 0.46,
+              to: 0.72,
               align: "left",
               cta: { text: "Contact Us", href: "#contact" }
-            },
-            {
-              index: "04",
-              title: "Evlo Digital",
-              description: "Seamlessly evolving your business through state-of-the-art web experiences and targeted growth engineering.",
-              from: 0.66,
-              to: 0.88,
-              align: "center",
-              cta: { text: "How We Evolve Your Business ↓", href: "#services" }
             }
           ]}
-          length={7}
+          length={6.5}
           scrollHint="Scroll to explore"
           interactionHint="Hover to scatter · Drag to spin"
         />
       </div>
 
-      {/* 02 SERVICES PARTICLE BENTO */}
+      {/* 02 MARQUEE ACCLAIM BADGES */}
+      <div id="acclaim" data-webild-section="WavyMarquee" data-webild-section-id="WavyMarquee-1" data-section="marquee" className="py-10 border-y border-border/50 overflow-hidden bg-card/40">
+        <WavyMarquee
+          speed={70}
+          items={[
+            { text: "✦ Evolving Digital Presence" },
+            { text: "✦ 3D Animation Website Build" },
+            { text: "✦ Revenue Accelerator" },
+            { text: "✦ Meta Ads & Google Ads" },
+            { text: "✦ Targeted Lead Generation" },
+            { text: "✦ Search Engine Optimization (SEO)" },
+            { text: "✦ Unique & Professional Design" },
+            { text: "✦ State-of-the-Art Web Development" },
+          ]}
+        />
+      </div>
+
+      {/* 03 SERVICES PARTICLE BENTO */}
       <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
         <ServicesParticleBento
           label="Capabilities"
@@ -118,23 +126,6 @@ export default function HomePage() {
               ],
               icon: "growth"
             }
-          ]}
-        />
-      </div>
-
-      {/* 03 MARQUEE ACCLAIM BADGES */}
-      <div id="acclaim" data-webild-section="WavyMarquee" data-webild-section-id="WavyMarquee-1" data-section="marquee" className="py-10 border-y border-border/50 overflow-hidden bg-card/40">
-        <WavyMarquee
-          speed={70}
-          items={[
-            { text: "✦ Evolving Digital Presence" },
-            { text: "✦ 3D Animation Website Build" },
-            { text: "✦ Revenue Accelerator" },
-            { text: "✦ Meta Ads & Google Ads" },
-            { text: "✦ Targeted Lead Generation" },
-            { text: "✦ Search Engine Optimization (SEO)" },
-            { text: "✦ Unique & Professional Design" },
-            { text: "✦ State-of-the-Art Web Development" },
           ]}
         />
       </div>
