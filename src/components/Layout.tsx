@@ -1,4 +1,4 @@
-import { Outlet } from "react-router-dom";
+import { Outlet, Link } from "react-router-dom";
 import NavbarGlidePill from "@/components/navbars/NavbarGlidePill";
 import ContactModal from "@/components/sections/contact/ContactModal";
 import { ArrowUp, ArrowUpRight, Globe } from "lucide-react";
@@ -68,13 +68,13 @@ export default function Layout() {
         <NavbarGlidePill
           brand="Evlo Digital"
           navItems={[
-            { name: "Services", href: "#services" },
-            { name: "Growth Stack", href: "#playground" },
-            { name: "Impact", href: "#impact" },
-            { name: "Methodology", href: "#process" },
-            { name: "Contact", href: "#contact" },
+            { name: "Services", href: "/#services" },
+            { name: "Growth Stack", href: "/#playground" },
+            { name: "Impact", href: "/#impact" },
+            { name: "Methodology", href: "/#process" },
+            { name: "Contact", href: "/#contact" },
           ]}
-          primaryButton={{ text: "Evolve My Brand", href: "#contact" }}
+          primaryButton={{ text: "Evolve My Brand", href: "/#contact" }}
         />
       </header>
 
@@ -140,10 +140,10 @@ export default function Layout() {
             <div>
               <h4 className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">Navigation</h4>
               <ul className="space-y-2.5 text-sm">
-                <li><a href="#services" className="hover:text-accent transition-colors">Services</a></li>
-                <li><a href="#playground" className="hover:text-accent transition-colors">Growth Stack</a></li>
-                <li><a href="#impact" className="hover:text-accent transition-colors">Client Impact</a></li>
-                <li><a href="#process" className="hover:text-accent transition-colors">Methodology</a></li>
+                <li><a href="/#services" className="hover:text-accent transition-colors">Services</a></li>
+                <li><a href="/#playground" className="hover:text-accent transition-colors">Growth Stack</a></li>
+                <li><a href="/#impact" className="hover:text-accent transition-colors">Client Impact</a></li>
+                <li><a href="/#process" className="hover:text-accent transition-colors">Methodology</a></li>
               </ul>
             </div>
 
@@ -175,8 +175,8 @@ export default function Layout() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-border/40 text-xs text-muted-foreground font-mono">
             <div>© 2026 Evlo Digital Agency Ltd. All rights reserved.</div>
             <div className="flex items-center gap-6">
-              <span>Privacy Policy</span>
-              <span>Terms of Engagement</span>
+              <Link to="/terms" className="hover:text-accent transition-colors">Privacy Policy</Link>
+              <Link to="/terms" className="hover:text-accent transition-colors">Terms &amp; Conditions</Link>
               <button
                 type="button"
                 onClick={scrollToTop}

@@ -59,7 +59,7 @@ export default function NavbarGlidePill({
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-full bg-[linear-gradient(180deg,color-mix(in_srgb,var(--background)_55%,transparent),transparent)]" />
       <div ref={panelRef} className="relative mx-auto w-[var(--container)]">
         <div className="grid grid-cols-[1fr_auto] items-center gap-4 py-4 min-[94.5rem]:grid-cols-[1fr_auto_1fr]">
-          <motion.a {...rise(0)} href="#home" className="flex items-center gap-2.5 justify-self-start text-[length:var(--text-body-lg)] font-medium tracking-[-0.02em]">
+          <motion.a {...rise(0)} href="/" className="flex items-center gap-2.5 justify-self-start text-[length:var(--text-body-lg)] font-medium tracking-[-0.02em]">
             <svg viewBox="0 0 24 24" aria-hidden="true" className="size-6 text-accent" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M12 3a9 9 0 1 0 9 9c0-.6 0-1.2-.1-1.8H9.5a2.5 2.5 0 0 1 0-5H18" />
               <circle cx="18" cy="6" r="1.5" fill="currentColor" stroke="none" />
